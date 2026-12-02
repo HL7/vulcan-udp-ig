@@ -5,7 +5,7 @@ Description: """These codes represent intended use of an address.  There is an H
 for Contact entity type - this has "prefered" binding and must therefore be included in this value set
 This is a UDP specific value set using NCIT codes to extend a required HL7 value set.
 
-Neither HL7 nor NCIT have the simle concept of a "legal address".  HL7 has the concept of an Administrative address
+Neither HL7 nor NCIT have the simple concept of a "legal address".  HL7 has the concept of an Administrative address
 which is not precise enough and NCIT has Sponsor Legal Address, Co-SPonsor Legal Address etc
 For the present we shall use the HL7 ADMIN address as the designation of the legal address.
 """

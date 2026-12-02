@@ -1,23 +1,36 @@
-//-----------------------------------------------------------------------------------------------------
-Extension: M11_ProtocolSummary
-Id: m11-protocol-summary
-Description: "Summary to a protocol."
-Context: M11_ResearchStudyProfile
+//--------------------------------------------------------------------------------------
+//
+Profile: M11-design-table
+Parent: ResearchStudy
+Id: m11-design-table
+Description: """Profile of ResearchStudy resource to be used as Reporting details  according to M11 Table of reportings """
 * insert rs-copyright-structure
 * ^extension[$ext-fmm].valueInteger = 2
 * ^status = #active
 
+* extension contains
+  m11-protocol-design named design 0..* MS 
+  
+  //-----------------------------------------------------------------------------------------------------
+Extension: M11_ProtocolDesign
+Id: m11-protocol-design
+Description: "Design of a protocol."
+Context: M11_ResearchStudyProfile
+* insert rs-copyright-structure
+* ^extension[$ext-fmm].valueInteger = 2
+* ^status = #active
 * value[x] 0..0
-* . ^short = "Summary of a protocol"
-* . ^definition = "Representation of summary of a study protocol."
-* . ^comment = "This is Section 1 of the ICH Technical Summary and Guideline."
+
+* . ^short = "Design of a protocol"
+* . ^definition = "Representation of design of a study protocol."
+* . ^comment = "This is Section 1 of the ICH Technical Design and Guideline Documents"
 
 // * obeys xxxxx
 
 
 * extension contains
 
-objectiveAndEstimandSummary 1..1 MS and
+// objectiveAndEstimandDesign 1..1 MS and
 interventionModel 1..1 MS and
 populationType 1..1 MS and
 controlType 1..1 MS and
@@ -52,15 +65,15 @@ totalPlannedDurationOfTrialParticipation 1..1 and // invariant either quantity o
 alternateDescriptionOfPlannedDurationOfTrialParticipation 1..1 and // invariant ifdurationwillvary either quantity or alterative text and
 additionalDescriptionofDuration 1..1  and  //(0..1)
 independentCommittees 1..* MS and //(1..*)
-otherCommittees 1..* and  //(0..*)
-trialSchema 1..1 MS and
+otherCommittees 1..* // and  //(0..*)
+/* trialSchema 1..1 MS and
 schemaNotes 1..1 and  //(0..1)
-scheduleofActivities 1..1 MS
+scheduleofActivities 1..1 MS */
 
 
-* extension[objectiveAndEstimandSummary].value[x] only string or markdown
+/* * extension[objectiveAndEstimandDesign].value[x] only string or markdown
   * ^short = "C218839 Primary and Secondary Objectives and Estimands"
-  * ^definition = "A descriptive summary of the primary and secondary objectives and their associated estimands related to the trial."
+  * ^definition = "A descriptive design of the primary and secondary objectives and their associated estimands related to the trial." */
 
 * extension[interventionModel].value[x] only CodeableConcept  
 * extension[interventionModel].value[x] from M11InterventionModelVS (required)
@@ -193,17 +206,17 @@ scheduleofActivities 1..1 MS
   * ^short = "C218719 Other Committees" 
   * ^definition = "A committee that is different than the one(s) previously specified or mentioned."
 
-* extension[trialSchema].value[x] only string 
-  * ^short = "C93682 Trial Schema" 
-  * ^definition = "A diagram that outlines the decision points (e.g. randomisation, response evaluation) that define the different paths a participant could take through the trial."
+// * extension[trialSchema].value[x] only string 
+//   * ^short = "C93682 Trial Schema" 
+//   * ^definition = "A diagram that outlines the decision points (e.g. randomisation, response evaluation) that define the different paths a participant could take through the trial."
 
-* extension[schemaNotes].value[x] only string 
-  * ^short = "C218720 Schema Notes" 
-  * ^definition = "A brief written record describing the trial schematic."
+// * extension[schemaNotes].value[x] only string 
+//   * ^short = "C218720 Schema Notes" 
+//   * ^definition = "A brief written record describing the trial schematic."
 
-* extension[scheduleofActivities].value[x] only string 
-  * ^short = "C132349 Schedule of Activities" 
-  * ^definition = "The schedule of activities captures the procedures that will be accomplished at each trial visit, contact with participants. A tabular format is recommended."
+// * extension[scheduleofActivities].value[x] only string 
+//   * ^short = "C132349 Schedule of Activities" 
+//   * ^definition = "The schedule of activities captures the procedures that will be accomplished at each trial visit, contact with participants. A tabular format is recommended."
 
 
 // Invariants ..................

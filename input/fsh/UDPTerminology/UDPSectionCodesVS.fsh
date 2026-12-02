@@ -1,3 +1,18 @@
+// ValueSet: UDPSectionCodes03VS
+// Id: udp-section-codes-03-vs
+// Title: "UDP Section Codes Value Set - section 3 only"
+// Description: """Codes representing parts of section 3 of M11."""
+// * insert rs-copyright-terminology
+// * ^status = #active
+// * ^extension[$ext-fmm].valueInteger = 2
+// * ^experimental = false
+// * ^status = #active
+// * ^publisher = "UDP"
+// * $NCIT#C218528  "ICH M11 Protocol Section 3.1.1 Primary Objective"
+// * $NCIT#C218530  "ICH M11 Protocol Section 3.2.1 Secondary Objective"
+// * $NCIT#C218532  "ICH M11 Protocol Section 3.3.1 Exploratory Objective"
+
+
 ValueSet: UDPSectionCodesVS
 Id: udp-section-codes-vs
 Title: "UDP Section Codes Value Set"
@@ -18,13 +33,20 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218516  "ICH M11 Protocol Section 1.1.1 Primary and Secondary Objectives and Estimands"
 * $NCIT#C218517  "ICH M11 Protocol Section 1.1.2 Overall Design"
 * $NCIT#C218518  "ICH M11 Protocol Section 1.2 Trial Schema"
+* $UDP_Term#018  "ICH M11 Protocol Section 1.2.1 Trial Schema Description"
+* $UDP_Term#019  "ICH M11 Protocol Section 1.2.2 Trial Schema Notes"
 * $NCIT#C218519  "ICH M11 Protocol Section 1.3 Schedule of Activities"
+
 * $NCIT#C218520  "ICH M11 Protocol Section 2 INTRODUCTION"
 * $NCIT#C218521  "ICH M11 Protocol Section 2.1 Purpose of Trial"
 * $NCIT#C218522  "ICH M11 Protocol Section 2.2 Assessment of Risks and Benefits"
 * $NCIT#C218523  "ICH M11 Protocol Section 2.2.1 Risk Summary and Mitigation Strategy"
+* $UDP_Term#001  "ICH M11 Protocol Section 2.2.1.1 Risk Summary and Mitigation Strategy - Trial Intervention"
+* $UDP_Term#002  "ICH M11 Protocol Section 2.2.1.2 Risk Summary and Mitigation Strategy - Trial Procedures"
+* $UDP_Term#003  "ICH M11 Protocol Section 2.2.1.3 Risk Summary and Mitigation Strategy - Other"
 * $NCIT#C218524  "ICH M11 Protocol Section 2.2.2 Benefit Summary"
 * $NCIT#C218525  "ICH M11 Protocol Section 2.2.3 Overall Risk-Benefit Assessment"
+
 * $NCIT#C218526  "ICH M11 Protocol Section 3 TRIAL OBJECTIVES AND ASSOCIATED ESTIMANDS"
 * $NCIT#C218527  "ICH M11 Protocol Section 3.1 Primary Objective(s) and Associated Estimand(s)"
 * $NCIT#C218528  "ICH M11 Protocol Section 3.1.1 Primary Objective"
@@ -32,8 +54,14 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218530  "ICH M11 Protocol Section 3.2.1 Secondary Objective"
 * $NCIT#C218531  "ICH M11 Protocol Section 3.3 Exploratory Objective(s)"
 * $NCIT#C218532  "ICH M11 Protocol Section 3.3.1 Exploratory Objective"
+
 * $NCIT#C218533  "ICH M11 Protocol Section 4 TRIAL DESIGN"
 * $NCIT#C218534  "ICH M11 Protocol Section 4.1 Description of Trial Design"
+* $UDP_Term#004  "ICH M11 Protocol Section 4.1.0.1 Overall Description of Trial Design and Description of Intervention Model"
+* $UDP_Term#005  "ICH M11 Protocol Section 4.1.0.2 Description of Trial Duration"
+* $UDP_Term#006  "ICH M11 Protocol Section 4.1.0.3 Description of Method of Assignment to Trial Intervention"
+* $UDP_Term#007  "ICH M11 Protocol Section 4.1.0.4 Description of Level and Method of Blinding"
+* $UDP_Term#008  "ICH M11 Protocol Section 4.1.0.5 Additional Description of Trial Design"
 * $NCIT#C218535  "ICH M11 Protocol Section 4.1.1 Stakeholder Input into Design"
 * $NCIT#C218536  "ICH M11 Protocol Section 4.2 Rationale for Trial Design"
 * $NCIT#C218537  "ICH M11 Protocol Section 4.2.1 Rationale for Estimand(s)"
@@ -45,7 +73,10 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218543  "ICH M11 Protocol Section 4.2.7 Rationale for Other Trial Design Aspects"
 * $NCIT#C218544  "ICH M11 Protocol Section 4.3 Trial Stopping Rules"
 * $NCIT#C218545  "ICH M11 Protocol Section 4.4 Start of Trial and End of Trial"
+* $UDP_Term#020  "ICH M11 Protocol Section 4.4.1 Start of Trial"
+* $UDP_Term#021  "ICH M11 Protocol Section 4.4.2 End of Trial"
 * $NCIT#C218546  "ICH M11 Protocol Section 4.5 Access to Trial Intervention After End of Trial"
+
 * $NCIT#C218547  "ICH M11 Protocol Section 5 TRIAL POPULATION"
 * $NCIT#C218548  "ICH M11 Protocol Section 5.1 Description of Trial Population and Rationale"
 * $NCIT#C218549  "ICH M11 Protocol Section 5.2 Inclusion Criteria"
@@ -59,6 +90,9 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218557  "ICH M11 Protocol Section 5.5.3 Physical Activity Restrictions"
 * $NCIT#C218558  "ICH M11 Protocol Section 5.5.4 Other Activity Restrictions"
 * $NCIT#C218559  "ICH M11 Protocol Section 5.6 Screen Failure and Rescreening"
+* $UDP_Term#009  "ICH M11 Protocol Section 5.6.1 Screen Failure"
+* $UDP_Term#010  "ICH M11 Protocol Section 5.6.2 Rescreening"
+
 * $NCIT#C218560  "ICH M11 Protocol Section 6 TRIAL INTERVENTION AND CONCOMITANT THERAPY"
 * $NCIT#C218561  "ICH M11 Protocol Section 6.1 Description of Investigational Trial Intervention"
 * $NCIT#C218562  "ICH M11 Protocol Section 6.2 Rationale for Investigational Trial Intervention Dose and Regimen"
@@ -82,6 +116,7 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218580  "ICH M11 Protocol Section 6.10 Concomitant Therapy"
 * $NCIT#C218581  "ICH M11 Protocol Section 6.10.1 Prohibited Concomitant Therapy"
 * $NCIT#C218582  "ICH M11 Protocol Section 6.10.2 Permitted Concomitant Therapy"
+
 * $NCIT#C218583  "ICH M11 Protocol Section 7 PARTICIPANT DISCONTINUATION OF TRIAL INTERVENTION AND DISCONTINUATION OR WITHDRAWAL FROM TRIAL"
 * $NCIT#C218584  "ICH M11 Protocol Section 7.1 Discontinuation of Trial Intervention for Individual Participants"
 * $NCIT#C218585  "ICH M11 Protocol Section 7.1.1 Permanent Discontinuation of Trial Intervention"
@@ -89,9 +124,13 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218587  "ICH M11 Protocol Section 7.1.3 Rechallenge"
 * $NCIT#C218588  "ICH M11 Protocol Section 7.2 Participant Discontinuation or Withdrawal from the Trial"
 * $NCIT#C218589  "ICH M11 Protocol Section 7.3 Management of Loss to Follow-Up"
+
 * $NCIT#C218590  "ICH M11 Protocol Section 8 TRIAL ASSESSMENTS AND PROCEDURES"
 * $NCIT#C218591  "ICH M11 Protocol Section 8.1 Trial Assessments and Procedures Considerations"
 * $NCIT#C218592  "ICH M11 Protocol Section 8.2 Screening/Baseline Assessments and Procedures"
+// TODO Check additional section codes make sense
+* $UDP_Term#011  "ICH M11 Protocol Section 8.2.1 Screening Assessments and Procedures"
+* $UDP_Term#012  "ICH M11 Protocol Section 8.2.2 Baseline Assessments and Procedures"
 * $NCIT#C218593  "ICH M11 Protocol Section 8.3 Efficacy Assessments and Procedures"
 * $NCIT#C218594  "ICH M11 Protocol Section 8.4 Safety Assessments and Procedures"
 * $NCIT#C218595  "ICH M11 Protocol Section 8.4.1 Physical Examination"
@@ -107,6 +146,7 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218605  "ICH M11 Protocol Section 8.6.3 Other Biomarkers"
 * $NCIT#C218606  "ICH M11 Protocol Section 8.7 Immunogenicity Assessments"
 * $NCIT#C218607  "ICH M11 Protocol Section 8.8 Medical Resource Utilisation and Health Economics"
+
 * $NCIT#C218608  "ICH M11 Protocol Section 9 ADVERSE EVENTS, SERIOUS ADVERSE EVENTS, PRODUCT COMPLAINTS, PREGNANCY AND POSTPARTUM INFORMATION, AND SPECIAL SAFETY SITUATIONS"
 * $NCIT#C218609  "ICH M11 Protocol Section 9.1 Definitions"
 * $NCIT#C218610  "ICH M11 Protocol Section 9.1.1 Definitions of Adverse Events"
@@ -116,6 +156,15 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218614  "ICH M11 Protocol Section 9.2 Timing and Procedures for Collection and Reporting"
 * $NCIT#C218615  "ICH M11 Protocol Section 9.2.1 Timing"
 * $NCIT#C218616  "ICH M11 Protocol Section 9.2.2 Collection Procedures"
+
+// TODO Check additional section codes make sense
+* $UDP_Term#013  "ICH M11 Protocol Section 9.2.2.1 Collection Procedures: Identification"
+* $UDP_Term#014  "ICH M11 Protocol Section 9.2.2.2 Collection Procedures: Severity"
+* $UDP_Term#015  "ICH M11 Protocol Section 9.2.2.3 Collection Procedures: Causality"
+* $UDP_Term#016  "ICH M11 Protocol Section 9.2.2.4 Collection Procedures: Recording"
+* $UDP_Term#017  "ICH M11 Protocol Section 9.2.2.5 Collection Procedures: Follow-up"
+
+
 * $NCIT#C218617  "ICH M11 Protocol Section 9.2.3 Reporting"
 * $NCIT#C218618  "ICH M11 Protocol Section 9.2.3.1 Regulatory Reporting Requirements"
 * $NCIT#C218619  "ICH M11 Protocol Section 9.2.4 Adverse Events of Special Interest"
@@ -124,6 +173,7 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218622  "ICH M11 Protocol Section 9.3.1 Participants Who Become Pregnant During the Trial"
 * $NCIT#C218623  "ICH M11 Protocol Section 9.3.2 Participants Whose Partners Become Pregnant During the Trial"
 * $NCIT#C218624  "ICH M11 Protocol Section 9.4 Special Safety Situations"
+
 * $NCIT#C218625  "ICH M11 Protocol Section 10 STATISTICAL CONSIDERATIONS"
 * $NCIT#C218626  "ICH M11 Protocol Section 10.1 General Considerations"
 * $NCIT#C218627  "ICH M11 Protocol Section 10.2 Analysis Sets"
@@ -148,6 +198,7 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218646  "ICH M11 Protocol Section 10.9 Interim Analyses"
 * $NCIT#C218647  "ICH M11 Protocol Section 10.10 Multiplicity Adjustments"
 * $NCIT#C218648  "ICH M11 Protocol Section 10.11 Sample Size Determination"
+
 * $NCIT#C218649  "ICH M11 Protocol Section 11 TRIAL OVERSIGHT AND OTHER GENERAL CONSIDERATIONS"
 * $NCIT#C218650  "ICH M11 Protocol Section 11.1 Regulatory and Ethical Considerations"
 * $NCIT#C218651  "ICH M11 Protocol Section 11.2 Trial Oversight"
@@ -165,10 +216,12 @@ These codes are present in UDP to allow granularity in narrative compositions.
 * $NCIT#C218663  "ICH M11 Protocol Section 11.10 Protocol Deviations"
 * $NCIT#C218664  "ICH M11 Protocol Section 11.11 Early Site Closure"
 * $NCIT#C218665  "ICH M11 Protocol Section 11.12 Data Dissemination"
+
 * $NCIT#C218666  "ICH M11 Protocol Section 12 APPENDIX: SUPPORTING DETAILS"
 * $NCIT#C218667  "ICH M11 Protocol Section 12.1 Clinical Laboratory Tests"
 * $NCIT#C218668  "ICH M11 Protocol Section 12.2 Country/Region-Specific Differences"
 * $NCIT#C218669  "ICH M11 Protocol Section 12.3 Prior Protocol Amendment(s)"
+
 * $NCIT#C218670  "ICH M11 Protocol Section 13 APPENDIX: GLOSSARY OF TERMS AND ABBREVIATIONS"
 * $NCIT#C218671  "ICH M11 Protocol Section 14 APPENDIX: REFERENCES"
 

@@ -1,9 +1,20 @@
 {
-  "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl" : null,
   "http://unstats.un.org/unsd/methods/m49/m49.htm" : null,
+  "http://hl7.org/fhir/ValueSet/basic-resource-type" : null,
+  "https://HL7Vulcan.org/UDP/target" : null,
+  "http://HL7Vulcan.org/UDP/Terminology" : null,
+  "http://unitsofmeasure.org" : null,
+  "https://HL7Vulcan.org/UDP/Terminology/IDMP" : null,
+  "http://terminology.hl7.org/CodeSystem/mdr" : null,
+  "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl" : null,
+  "http://HL7Vulcan.org/UDP/target" : null,
   "urn:ietf:bcp:47" : null,
   "urn:ietf:bcp:13" : null,
   "urn:iso:std:iso:3166" : null,
+  "https://exemplarSponsor.com/sponsor-identifier" : null,
   "urn:iso:std:iso:3166:-2" : null,
-  "http://unitsofmeasure.org" : null
+  "http://loinc.org" : null,
+  "https://HL7Vulcan.org/UDP/Terminology" : null,
+  "http://HL7Vulcan.org/UDP/Terminology/IDMP" : null,
+  "http://snomed.info/sct" : null
 }

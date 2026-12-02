@@ -1,3 +1,9 @@
+<div style="background-color: MediumOrchid; color: white; padding: 2px 5px;">
+  <strong>Not M11 Content</strong><br>
+  <span style="color: LightGray;"><strong>Content in this section is supplemental to ICH M11 specifications except where marked.</strong></span>
+</div>
+
+
 ### Implementation Best Practices
 
 As this is the first version, best practices specific to this implementation guide are still being identified and consolidated. Future versions will incorporate insights and recommendations based on real-world implementation experiences.

@@ -1,3 +1,8 @@
+<div style="background-color: MediumOrchid; color: white; padding: 2px 5px;">
+  <strong>Not M11 Content</strong><br>
+  <span style="color: LightGray;"><strong>Content in this section is supplemental to ICH M11 specifications except where marked.</strong></span>
+</div>
+
 ### Related Initiatives
 
 Efforts to harmonize and structure protocols have been undertaken by various groups over many years.

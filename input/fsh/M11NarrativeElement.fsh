@@ -28,6 +28,10 @@ headings can additional codes be created."""
 * insert rs-copyright-structure
 * ^extension[$ext-fmm].valueInteger = 2
 * ^status = #active
+
+* section.extension contains
+    m11-composition-order named order 0..1 
+
 * subject. ^short = "Reference to the protocol that the narrative refers to" 
 * subject. ^comment = "This reference provides a rapid means of relating a specific narrative instnace to
 the protocol to which it belongs." 
