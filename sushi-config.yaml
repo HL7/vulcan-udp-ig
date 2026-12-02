@@ -368,7 +368,7 @@ groups:
     - MedicinalProductDefinition/InvestigationalMedicinalProduct
     - Organization/CoSponsorOrganization
     - Organization/DevicesOrganization
-    - Organization/Exemplar-Regulator-Organization
+    - Organization/Regulator-Organization
     - Organization/LocalSponsorOrganization
     - Organization/SponsorOrganization
     - Practitioner/CoSponsorPractitioner
