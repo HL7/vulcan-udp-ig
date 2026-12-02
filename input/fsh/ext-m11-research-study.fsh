@@ -28,6 +28,7 @@ Context: M11_ResearchStudyProfile
   * ^definition = "The date on which the document is versioned."
   * ^comment = "The date on ResearchStudy is the date the resource last significantly changed - not the same as the protocol version date"
 
+
 //-------------------------------------------------------------------------------------
 //
 Extension: M11_ProtocolDifferences
