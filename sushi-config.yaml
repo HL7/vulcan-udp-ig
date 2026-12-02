@@ -175,6 +175,23 @@ groups:
     resources:
     - StructureDefinition/m11-approval
     - StructureDefinition/m11-confidentiality-statement
+    - StructureDefinition/m11-objective-table
+    - StructureDefinition/m11-reporting-table
+    - StructureDefinition/m11-design-table
+    - StructureDefinition/m11-intervention-table
+
+    - StructureDefinition/m11-protocol-differences
+    - StructureDefinition/m11-estimands
+    - StructureDefinition/m11-intercurrent-events
+    - StructureDefinition/m11-objective
+    - StructureDefinition/m11-intervention
+    - StructureDefinition/m11-protocol-design
+    - StructureDefinition/m11-reporting
+    - StructureDefinition/m11-composition-order
+
+#usdm-estimand-treatment - would now be done as composition.section.extra
+
+
   GroupNAR:
     name: "Profiles & Extensions: Narrative Structures"
     description: Profiles and Extensions to allow representation of narrative structures. M11 as part of the name only signifies alignment to M11 - HL7 is the owner
@@ -184,7 +201,7 @@ groups:
     - StructureDefinition/m11-research-study
     - StructureDefinition/narrative-elements
   GroupAMD:
-    name: "Profiles & Extensions: Protocol amendment"
+    name: "Profiles & Extensions: Protocol Amendment"
     description: Profiles and Extensions representing amendments to a protocol.  M11 as part of the name only signifies alignment to M11 - HL7 is the owner
     resources:
     - StructureDefinition/m11-protocol-amendment
@@ -199,23 +216,43 @@ groups:
   GroupVSM11:
     name: "Terminology: M11 Value Sets"
     description: "These define sets of codes used by systems conforming to this implementation guide. 
-                  This list has value sets defined by the M11 Techncial Specification.  These are FHIR representations of those value sets.
-                  (NOTE ICH and CDISC have a Memorandum of Understanding (MOU) to 
-                  support the maintenance and governance of ICH M11 controlled terminology ocusing on 
-                  the use of CDISC’s unified governance process and terminology services for long-term support.)"
+        This list has value sets defined by the M11 Techncial Specification.  These are FHIR representations of those value sets.
+        (NOTE ICH and CDISC have a Memorandum of Understanding (MOU) to 
+        support the maintenance and governance of ICH M11 controlled terminology ocusing on 
+        the use of CDISC’s unified governance process and terminology services for long-term support.)"
     resources:
     - ValueSet/m11-amendment-details-statement-vs
     - ValueSet/m11-amendment-scope-enrollment-vs
+    - ValueSet/m11-amendment-status-vs
+    - ValueSet/m11-arm-type-vs
     - ValueSet/m11-blinded-roles-vs
+    - ValueSet/m11-control-type-vs
     - ValueSet/m11-country-region-vs
+    - ValueSet/m11-event-type-vs
+    - ValueSet/m11-dose-form-vs
+    - ValueSet/m11-imp-nimp-type-vs
+    - ValueSet/m11-independent-committees-vs
+    - ValueSet/m11-intervention-assignment-method-vs
+    - ValueSet/m11-intervention-model-vs
+    - ValueSet/m11-intervention-type-vs
     - ValueSet/m11-phase-vs
+    - ValueSet/m11-population-type-vs
+    - ValueSet/m11-protocol-section-vs
+    - ValueSet/m11-route-vs
+    - ValueSet/m11-site-distribution-vs
+    - ValueSet/m11-site-geographic-scope-vs
+    - ValueSet/m11-source-code-vs
     - ValueSet/m11-study-amendment-reason-vs
     - ValueSet/m11-study-amendment-scope-vs
+    - ValueSet/m11-time-unit-vs
+    - ValueSet/m11-trial-blind-schema-vs
+    - ValueSet/m11-use-code-vs
     - ValueSet/m11-yes-no-vs
+
   GroupVSUDP:
     name: "Terminology: UDP Value Sets"
     description: "These define sets of codes used by systems conforming to this implementation guide. 
-                       This list is value sets that are defined by this IG."
+      This list is value sets that are defined by this IG."
     resources:
     - ValueSet/udp-address-purpose-type-vs
     - ValueSet/udp-identifier-type-vs
@@ -224,26 +261,141 @@ groups:
     - ValueSet/udp-related-artifact-type-vs
     - ValueSet/udp-section-codes-vs
     - ValueSet/udp-study-title-type-vs
+
+    - ValueSet/udp-country-vs
+    - ValueSet/udp-region-vs
+    - ValueSet/udp-condition-vs
+    - ValueSet/udp-target-Maximum-vs
+
+
 # Examples
+  GroupTitlePage:
+    name: "Title Page Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - ResearchStudy/Amendment-001
+    - ResearchStudy/title-page-001
+
+  GroupSection01:
+    name: "Section 01 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources: 
+    - Composition/Narrative-Composition-M11Section01
+    - ResearchStudy/DesignTable-01
+
+  GroupSection02:
+    name: "Section 02 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section02
+
+  GroupSection03:
+    name: "Section 03 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section03
+    - Composition/Estimands-exploratory-01
+    - Composition/Estimands-primary-01
+    - Composition/Estimands-secondary-01
+
+  GroupSection04:
+    name: "Section 04 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section04    
+
+  GroupSection05:
+    name: "Section 05 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section05
+  
+  GroupSection06:
+    name: "Section 06 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section06
+    - ActivityDefinition/InterventionTable-Row1
+    - ActivityDefinition/InterventionTable-Row2
+    - ActivityDefinition/InterventionTable-Row3
+
+  GroupSection07:
+    name: "Section 07 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section07
+
+  GroupSection08:
+    name: "Section 08 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section08
+
+  GroupSection09:
+    name: "Section 09 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section09
+    - Composition/ReportingTable-Row1
+    - Composition/ReportingTable-Row2
+    - Composition/ReportingTable-Row3
+
+  GroupSection10:
+    name: "Section 10 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section10 
+ 
+  GroupSection11:
+    name: "Section 11 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section11  
+
+  GroupSection12:
+    name: "Section 12 Mapping Example"
+    description: "instances pointed to by the mapping spreadsheet"
+    resources:
+    - Composition/Narrative-Composition-M11Section12
+    - ResearchStudy/Section12-2
+    - ResearchStudy/Section12-3a
+    - ResearchStudy/Section12-3b
+
+  GroupMappingCommon:
+    name: "Common external entities for M11 Mapping"
+    description: "These are items that the M11 mapping but does not necessarilly specify all the details"
+    resources:
+    - MedicinalProductDefinition/InvestigationalMedicinalProduct
+    - Organization/CoSponsorOrganization
+    - Organization/DevicesOrganization
+    - Organization/Exemplar-Regulator-Organization
+    - Organization/LocalSponsorOrganization
+    - Organization/SponsorOrganization
+    - Practitioner/CoSponsorPractitioner
+    - Practitioner/LocalSponsorPractitioner
+    - Practitioner/SponsorExpertPractitioner
+    - Practitioner/SponsorPractitioner
+
   GroupExemplar:
     name: "Example Instances: Exemplar Protocol"
     description: "These examples are a synthetic set of data that aims to exercise as many data points
       as possible.  The protocol described is entierly made up for illustration."
     resources:
-    - ResearchStudy/Exemplar-ResearchStudy-001
-    - Composition/Exemplar-Narrative
-    - Composition/Exemplar-Narrative-2.1
-    - MedicinalProductDefinition/Exemplar-MedicinalProduct
-    - Organization/Exemplar-CoSponsor-Organization
-    - Organization/Exemplar-Devices-Organization
-    - Organization/Exemplar-Local-Sponsor-Organization
-    - Organization/Exemplar-Regulator-Organization
-    - Organization/Exemplar-Sponsor-Organization
-    - Practitioner/Exemplar-CoSponsor-Practitioner
-    - Practitioner/Exemplar-Local-Sponsor-Practitioner
-    - Practitioner/Exemplar-Sponsor-Expert-Practitioner
-    - Practitioner/Exemplar-Sponsor-Practitioner
-    - ResearchStudy/Exemplar-ResearchStudy-Current-Amendment
+   # - ResearchStudy/Exemplar-ResearchStudy-001
+   # - Composition/Exemplar-Narrative
+   # - Composition/Exemplar-Narrative-2.1
+   # - MedicinalProductDefinition/Exemplar-MedicinalProduct
+   # - Organization/Exemplar-CoSponsor-Organization
+   # - Organization/Exemplar-Devices-Organization
+   # - Organization/Exemplar-Local-Sponsor-Organization
+   # - Organization/Exemplar-Regulator-Organization
+   # - Organization/Exemplar-Sponsor-Organization
+   # - Practitioner/Exemplar-CoSponsor-Practitioner
+   # - Practitioner/Exemplar-Local-Sponsor-Practitioner
+   # - Practitioner/Exemplar-Sponsor-Expert-Practitioner
+   # - Practitioner/Exemplar-Sponsor-Practitioner
+   # - ResearchStudy/Exemplar-ResearchStudy-Current-Amendment
+  
   GroupJPN:
     name: "Example Instances: Japanese Protocol"
     description: "These examples show how the same content can be represented in both English and Japanese. 
@@ -290,27 +442,12 @@ groups:
     #- Organization/Narrative-Organization
 
   
-  # GroupIGBJ:
-  #   name: "Example Instances: Narrative"
-  #   description: "Example Protocol - IGBJ - English.  These examples illustrate hoqw the narrative sections can be structured.
-  #      There is one example where all the narrative elements are present in a single composition, another that illustrates placing 
-  #     the narratives in distinct instances; another that shows a mixture of the approaches and a finaal one that shows narrative 
-  #     sections that are not present in the M11 Template.  See also the section in fhir-representation.html#narrative-representation"
-  #   resources:
-  #   - Composition/IGBJ-Narrative
-  #   - Composition/IGBJ-Narrative-1.3
-  #   - Composition/IGBJ-Narrative-2.1
-  #   - Composition/IGBJ-Narrative-5.1
-  #   - Composition/IGBJ-Narrative-9
-  #   - MedicinalProductDefinition/IGBJ-MedicinalProduct
-  #   - Organization/IGBJ-Organization
-  #   - ResearchStudy/IGBJ-ResearchStudy
-  GroupELIG:
-    name: "Example Instances: Eligibility Criteria"
-    description: Structured Representation of Eligbility Criteria
-    resources:
-    - Group/DIBASY-Eligibility
-    # - Group/IGBJ-Eligibility
+  #GroupELIG:
+  #  name: "Example Instances: Eligibility Criteria"
+  #  description: Structured Representation of Eligbility Criteria
+  #  resources:
+  #  - Group/DIBASY-Eligibility
+  #  - Group/IGBJ-Eligibility
 
 #
 #

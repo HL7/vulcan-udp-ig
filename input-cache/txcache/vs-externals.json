@@ -1,3 +1,10 @@
 {
-  "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl" : null
+  "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl" : null,
+  "urn:iso:std:iso:3166" : null,
+  "urn:iso:std:iso:3166:-2" : null,
+  "https://HL7Vulcan.org/UDP/target" : null,
+  "https://HL7Vulcan.org/UDP/Terminology" : null,
+  "https://HL7Vulcan.org/UDP/Terminology/IDMP" : null,
+  "http://snomed.info/sct" : null,
+  "http://terminology.hl7.org/CodeSystem/mdr" : null
 }

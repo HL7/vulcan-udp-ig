@@ -36,6 +36,9 @@
         <a href="fhir-representation.html">FHIR Representation</a>
       </li>
       <li>
+        <a href="examples.html">Examples</a>
+      </li>
+      <li>
         <a href="bundles.html">Bundles</a>
       </li>
     </ul>

@@ -6,43 +6,83 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
+<artifact id="ActivityDefinition/InterventionTable-Row1" key="ActivityDefinition-InterventionTable-Row1" name="Active Treatment Arm"/>
+<artifact id="Group/eligibility-group-inclusion-age-weight" key="Group-eligibility-group-inclusion-age-weight" name="Age and Weight Inclusion Criteria"/>
+<artifact id="ResearchStudy/Amendment-001" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
+<artifact id="ResearchStudy/Section12-2" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
+<artifact id="ResearchStudy/Section12-3a" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
+<artifact id="ResearchStudy/Section12-3b" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="ResearchStudy/Exemplar-ResearchStudy-Current-Amendment" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
+<artifact id="Group/eligibility-group-inclusion-diagnosis-consent" key="Group-eligibility-group-inclusion-diagnosis-consent" name="Diagnosis and Consent Inclusion Criteria"/>
 <artifact id="Composition/Narrative-Complex" key="Composition-Narrative-Complex" name="Example Narrative Complex - Other Patterns and Non M11 Content Suggestion"/>
 <artifact id="Composition/Narrative-Composition-per-M11-Section-1" key="Composition-Narrative-Composition-per-M11-Section-1" name="Example Narrative Composition per M11 Section - Section 1"/>
 <artifact id="Composition/Narrative-Composition-per-M11-Section-2" key="Composition-Narrative-Composition-per-M11-Section-2" name="Example Narrative Composition per M11 Section - Section 2"/>
 <artifact id="Composition/Narrative-Composition-per-M11-Section-3" key="Composition-Narrative-Composition-per-M11-Section-3" name="Example Narrative Composition per M11 Section - Section 3"/>
 <artifact id="Composition/Narrative-Single-Composition" key="Composition-Narrative-Single-Composition" name="Example Narrative Single Composition"/>
+<artifact id="Composition/Narrative-Composition-M11Section01" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section02" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section03" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section04" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section05" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section06" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section07" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section08" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section09" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section10" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section11" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Narrative-Composition-M11Section12" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
 <artifact id="Composition/Narrative-Composition-Section-per-Section" key="Composition-Narrative-Composition-Section-per-Section" name="Example Narrative Single Composition with a Section for Each M11 Section"/>
+<artifact id="Composition/Estimands-primary-01" key="Composition-Estimands-primary-01" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/Estimands-secondary-01" key="Composition-Estimands-secondary-01" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/Estimands-exploratory-01" key="Composition-Estimands-exploratory-01" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/ReportingTable-Row1" key="Composition-ReportingTable-Row1" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/ReportingTable-Row2" key="Composition-ReportingTable-Row2" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/ReportingTable-Row3" key="Composition-ReportingTable-Row3" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Organization/CoSponsorOrganization" key="Organization-Exemplar-CoSponsor-Organization" name="Exemplar CoSponsor Organization"/>
 <artifact id="Organization/Exemplar-CoSponsor-Organization" key="Organization-Exemplar-CoSponsor-Organization" name="Exemplar CoSponsor Organization"/>
+<artifact id="Practitioner/CoSponsorPractitioner" key="Practitioner-Exemplar-CoSponsor-Practitioner" name="Exemplar CoSponsor Practitioner"/>
 <artifact id="Practitioner/Exemplar-CoSponsor-Practitioner" key="Practitioner-Exemplar-CoSponsor-Practitioner" name="Exemplar CoSponsor Practitioner"/>
+<artifact id="MedicinalProductDefinition/ComparatorProduct-01" key="MedicinalProductDefinition-ComparatorProduct-01" name="Exemplar Comparator Product"/>
 <artifact id="MedicinalProductDefinition/Exemplar-ComparatorProduct" key="MedicinalProductDefinition-Exemplar-ComparatorProduct" name="Exemplar Comparator Product"/>
+<artifact id="Organization/DevicesOrganization" key="Organization-Exemplar-Devices-Organization" name="Exemplar Devices Organization"/>
 <artifact id="Organization/Exemplar-Devices-Organization" key="Organization-Exemplar-Devices-Organization" name="Exemplar Devices Organization"/>
+<artifact id="Organization/LocalSponsorOrganization" key="Organization-Exemplar-Local-Sponsor-Organization" name="Exemplar Local Sponsor Organization"/>
 <artifact id="Organization/Exemplar-Local-Sponsor-Organization" key="Organization-Exemplar-Local-Sponsor-Organization" name="Exemplar Local Sponsor Organization"/>
+<artifact id="Practitioner/LocalSponsorPractitioner" key="Practitioner-Exemplar-Local-Sponsor-Practitioner" name="Exemplar Local Sponsor Practitioner"/>
 <artifact id="Practitioner/Exemplar-Local-Sponsor-Practitioner" key="Practitioner-Exemplar-Local-Sponsor-Practitioner" name="Exemplar Local Sponsor Practitioner"/>
+<artifact id="MedicinalProductDefinition/InvestigationalMedicinalProduct" key="MedicinalProductDefinition-Exemplar-MedicinalProduct" name="Exemplar Medicinal Product"/>
 <artifact id="MedicinalProductDefinition/Exemplar-MedicinalProduct" key="MedicinalProductDefinition-Exemplar-MedicinalProduct" name="Exemplar Medicinal Product"/>
 <artifact id="Composition/Exemplar-Narrative" key="Composition-Exemplar-Narrative" name="Exemplar Protocol Narrative"/>
 <artifact id="Composition/Exemplar-Narrative-2.1" key="Composition-Exemplar-Narrative-2.1" name="Exemplar Protocol Narrative 2.1"/>
 <artifact id="Organization/Exemplar-Regulator-Organization" key="Organization-Exemplar-Regulator-Organization" name="Exemplar Regulating Authority (ERA)"/>
+<artifact id="Organization/Regulator-Organization" key="Organization-Exemplar-Regulator-Organization" name="Exemplar Regulating Authority (ERA)"/>
+<artifact id="Practitioner/SponsorExpertPractitioner" key="Practitioner-Exemplar-Sponsor-Expert-Practitioner" name="Exemplar Sponsor Expert Medical Practitioner"/>
 <artifact id="Practitioner/Exemplar-Sponsor-Expert-Practitioner" key="Practitioner-Exemplar-Sponsor-Expert-Practitioner" name="Exemplar Sponsor Expert Medical Practitioner"/>
+<artifact id="Organization/SponsorOrganization" key="Organization-Exemplar-Sponsor-Organization" name="Exemplar Sponsor Organization"/>
 <artifact id="Organization/Exemplar-Sponsor-Organization" key="Organization-Exemplar-Sponsor-Organization" name="Exemplar Sponsor Organization"/>
+<artifact id="Practitioner/SponsorPractitioner" key="Practitioner-Exemplar-Sponsor-Practitioner" name="Exemplar Sponsor Practitioner"/>
 <artifact id="Practitioner/Exemplar-Sponsor-Practitioner" key="Practitioner-Exemplar-Sponsor-Practitioner" name="Exemplar Sponsor Practitioner"/>
 <artifact id="CodeSystem/ncit-cs" key="CodeSystem-ncit-cs" name="Fragment of NCIT Code System"/>
-<artifact id="ValueSet/m11-blindedRoles-vs" key="ValueSet-m11-blindedRoles-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-controlType-vs" key="ValueSet-m11-controlType-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-independentCommittees-vs" key="ValueSet-m11-independentCommittees-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-interventionAssignmentMethod-vs" key="ValueSet-m11-interventionAssignmentMethod-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-populationType-vs" key="ValueSet-m11-populationType-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-siteDistribution-vs" key="ValueSet-m11-siteDistribution-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-siteGeographicscope-vs" key="ValueSet-m11-siteGeographicscope-vs" name="ICH M11 ..."/>
-<artifact id="ValueSet/m11-trialBlindSchema-vs" key="ValueSet-m11-trialBlindSchema-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-population-type-vs" key="ValueSet-m11-population-type-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-control-type-vs" key="ValueSet-m11-control-type-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-intervention-assignment-method-vs" key="ValueSet-m11-intervention-assignment-method-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-site-distribution-vs" key="ValueSet-m11-site-distribution-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-site-geographic-scope-vs" key="ValueSet-m11-site-geographic-scope-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-trial-blind-schema-vs" key="ValueSet-m11-trial-blind-schema-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-blinded-roles-vs" key="ValueSet-m11-blinded-roles-vs" name="ICH M11 ..."/>
+<artifact id="ValueSet/m11-independent-committees-vs" key="ValueSet-m11-independent-committees-vs" name="ICH M11 ..."/>
 <artifact id="ValueSet/m11-amendment-details-statement-vs" key="ValueSet-m11-amendment-details-statement-vs" name="ICH M11 Amendment Details Statement Value Set Terminology"/>
 <artifact id="ValueSet/m11-amendment-scope-enrollment-vs" key="ValueSet-m11-amendment-scope-enrollment-vs" name="ICH M11 Amendment Scope Enrollment Description Value Set Terminology"/>
 <artifact id="ValueSet/m11-study-amendment-scope-vs" key="ValueSet-m11-study-amendment-scope-vs" name="ICH M11 Amendment Scope Value Set Terminology"/>
-<artifact id="ValueSet/m11-interventionModel-vs" key="ValueSet-m11-interventionModel-vs" name="ICH M11 Intervention Model Value Set Terminology"/>
+<artifact id="ValueSet/m11-amendment-status-vs" key="ValueSet-m11-amendment-status-vs" name="ICH M11 Amendment Status Value Set Terminology"/>
+<artifact id="ValueSet/m11-intervention-model-vs" key="ValueSet-m11-intervention-model-vs" name="ICH M11 Intervention Model Value Set Terminology"/>
 <artifact id="ValueSet/m11-yes-no-vs" key="ValueSet-cdisc-yes-no-vs" name="ICH M11 No Yes Value Set Terminology"/>
+<artifact id="ValueSet/m11-dose-form-vs" key="ValueSet-m11-dose-form-vs" name="ICH M11 Pharmaceutical Dose Form Value Set"/>
+<artifact id="ValueSet/m11-protocol-section-vs" key="ValueSet-m11-protocol-section-vs" name="ICH M11 Protocol Section Value Set Terminology"/>
 <artifact id="ValueSet/m11-study-amendment-reason-vs" key="ValueSet-m11-study-amendment-reason-vs" name="ICH M11 Reason for Amendment Value Set Terminology"/>
+<artifact id="ValueSet/m11-route-vs" key="ValueSet-m11-route-vs" name="ICH M11 Route of Administration Value Set"/>
 <artifact id="ValueSet/m11-country-region-vs" key="ValueSet-m11-country-region-vs" name="ICH M11 Study Amendment Country Value Set"/>
-<artifact id="ValueSet/m11-blinded-roles-vs" key="ValueSet-m11-blinded-roles-vs" name="ICH M11 Trial Blinding Role Value Set Terminology"/>
+<artifact id="ValueSet/m11-time-unit-vs" key="ValueSet-m11-time-unit-vs" name="ICH M11 Time Unit Value Set Terminology"/>
 <artifact id="ValueSet/m11-phase-vs" key="ValueSet-m11-phase-vs" name="ICH M11 Trial Phase Value Set Terminology"/>
 <artifact deprecated="true" id="MedicinalProductDefinition/IGBJ-MedicinalProduct" key="MedicinalProductDefinition-IGBJ-MedicinalProduct" name="IGBJ Medicinal Product"/>
 <artifact deprecated="true" id="Organization/IGBJ-Organization" key="Organization-IGBJ-Organization" name="IGBJ Organization"/>
@@ -60,30 +100,55 @@
 <artifact id="ResearchStudy/JPMA0001-eng" key="ResearchStudy-JPMA0001-eng" name="JPMA0001 Provided Example - English Language"/>
 <artifact id="ResearchStudy/JPMA0001-jpn" key="ResearchStudy-JPMA0001-jpn" name="JPMA0001 Provided Example - Japanese Language"/>
 <artifact id="Group/JPMA0001-Criteria-JPN" key="Group-JPMA0001-Criteria-JPN" name="Japanese Protocol from Vulcan UDP Eligibility Criteria"/>
+<artifact id="ValueSet/m11-arm-type-vs" key="ValueSet-m11-arm-type-vs" name="M11 Arm Type Elements Value Set using NCIT codes to create a FHIR value set."/>
+<artifact id="ValueSet/m11-event-type-vs" key="ValueSet-m11-event-type-vs" name="M11 Event Type Elements Value Set using NCIT codes to create a FHIR value set."/>
+<artifact id="ValueSet/m11-intervention-type-vs" key="ValueSet-m11-intervention-type-vs" name="M11 Intervention Type Elements Value Set using NCIT codes to create a FHIR value set."/>
 <artifact id="StructureDefinition/m11-research-study" key="StructureDefinition-m11-research-study" name="M11 Research Study Extension"/>
 <artifact id="StructureDefinition/m11-research-study-profile" key="StructureDefinition-m11-research-study-profile" name="M11 Research Study Profile"/>
+<artifact id="StructureDefinition/m11-protocol-differences" key="StructureDefinition-m11-protocol-differences" name="M11 Research Study Regional Differences"/>
+<artifact id="StructureDefinition/m11-estimands" key="StructureDefinition-m11-estimands" name="M11 Section 03 - Estimands Table"/>
+<artifact id="StructureDefinition/m11-intercurrent-events" key="StructureDefinition-m11-intercurrent-events" name="M11 Section 03 - Intercurrent Events Table Row"/>
+<artifact id="StructureDefinition/m11-objective" key="StructureDefinition-m11-objective" name="M11 Section 03.01.01, 03.02.01 and 03.03.01"/>
+<artifact id="ValueSet/m11-source-code-vs" key="ValueSet-m11-source-code-vs" name="M11 Source Code Elements Value Set using NCIT codes to create a FHIR value set."/>
+<artifact id="ValueSet/m11-use-code-vs" key="ValueSet-m11-use-code-vs" name="M11 Use Code Elements Value Set using NCIT codes to create a FHIR value set."/>
+<artifact id="ValueSet/m11-imp-nimp-type-vs" key="ValueSet-m11-imp-nimp-type-vs" name="M11 imp-nimp Elements Value Set using NCIT codes to create a FHIR value set."/>
+<artifact id="StructureDefinition/m11-intervention-table" key="StructureDefinition-m11-intervention-table" name="M11-Intervention-Table"/>
+<artifact id="StructureDefinition/m11-design-table" key="StructureDefinition-m11-design-table" name="M11-design-table"/>
+<artifact id="StructureDefinition/m11-objective-table" key="StructureDefinition-m11-objective-table" name="M11-objective-table"/>
+<artifact id="StructureDefinition/m11-reporting-table" key="StructureDefinition-m11-reporting-table" name="M11-reporting-Table"/>
 <artifact id="StructureDefinition/m11-amendment-detail" key="StructureDefinition-protocol-amendment-detail" name="M11_AmendmentDetails"/>
 <artifact id="StructureDefinition/m11-amendment-scope-impact" key="StructureDefinition-ResearchStudyStudyAmendmentScopeImpact" name="M11_AmendmentScopeImpact"/>
 <artifact id="StructureDefinition/m11-approval" key="StructureDefinition-m11-approval" name="M11_Approval"/>
+<artifact id="StructureDefinition/m11-composition-order" key="StructureDefinition-m11-composition-order" name="M11_CompositionOrder"/>
 <artifact id="StructureDefinition/m11-confidentiality-statement" key="StructureDefinition-m11-confidentiality-statement" name="M11_ConfidentialityStatement"/>
+<artifact id="StructureDefinition/m11-intervention" key="StructureDefinition-m11-intervention" name="M11_Intervention"/>
 <artifact id="StructureDefinition/m11-protocol-amendment" key="StructureDefinition-protocol-amendment" name="M11_ProtocolAmendment"/>
-<artifact id="StructureDefinition/m11-protocol-summary" key="StructureDefinition-m11-protocol-summary" name="M11_ProtocolSummary"/>
+<artifact id="StructureDefinition/m11-protocol-design" key="StructureDefinition-m11-protocol-design" name="M11_ProtocolDesign"/>
+<artifact id="StructureDefinition/m11-reporting" key="StructureDefinition-m11-reporting" name="M11_reporting"/>
 <artifact id="Organization/Narrative-Organization" key="Organization-Narrative-Organization" name="Narrative Author Organization"/>
 <artifact id="StructureDefinition/narrative-elements" key="StructureDefinition-narrative-elements" name="Narrative Elements"/>
 <artifact deprecated="true" id="CodeSystem/narrative-elements-cs" key="CodeSystem-narrative-elements-cs" name="Narrative Elements Code System"/>
-<artifact id="ResearchStudy/Exemplar-Protocol-Summary" key="ResearchStudy-Exemplar-Protocol-Summary" name="Protocol Summary"/>
+<artifact id="ActivityDefinition/InterventionTable-Row3" key="ActivityDefinition-InterventionTable-Row3" name="Open-label Extension Arm"/>
+<artifact id="ActivityDefinition/InterventionTable-Row2" key="ActivityDefinition-InterventionTable-Row2" name="Placebo Arm"/>
+<artifact id="Group/exclusion-group-exclusion-pregnancy" key="Group-exclusion-group-exclusion-pregnancy" name="Pregnancy and Infection Exclusion"/>
+<artifact id="Group/exclusion-group-exclusion-prior-biologics" key="Group-exclusion-group-exclusion-prior-biologics" name="Prior Biologic Therapy Exclusion"/>
+<artifact id="ResearchStudy/DesignTable-01" key="ResearchStudy-DesignTable-01" name="Protocol Design"/>
 <artifact id="StructureDefinition/m11-research-study-narratives" key="StructureDefinition-m11-research-study-narratives" name="Research Study Narratives"/>
+<artifact id="ResearchStudy/title-page-001" key="ResearchStudy-Exemplar-ResearchStudy-001" name="START HERE: Exemplar Research Study with narrative"/>
 <artifact id="ResearchStudy/Exemplar-ResearchStudy-001" key="ResearchStudy-Exemplar-ResearchStudy-001" name="START HERE: Exemplar Research Study with narrative"/>
 <artifact deprecated="true" id="StructureDefinition/study-design" key="StructureDefinition-study-design" name="StudyDesign"/>
-<artifact id="Group/DIBASY-Eligibility" key="Group-DIBASY-Eligibility" name="StudyEligibilityCriteria: Eligibility Criteria for DIBASY Trial"/>
-<artifact id="ValueSet/m11-target-Maximum-vs" key="ValueSet-m11-target-Maximum-vs" name="UDP ..."/>
+<artifact deprecated="true" id="Group/DIBASY-Eligibility" key="Group-DIBASY-Eligibility" name="StudyEligibilityCriteria: Eligibility Criteria for DIBASY Trial"/>
 <artifact id="ValueSet/udp-address-purpose-type-vs" key="ValueSet-udp-address-purpose-type-vs" name="UDP Address Purpose Type Value Set"/>
+<artifact id="ValueSet/udp-country-vs" key="ValueSet-udp-country-vs" name="UDP Country Value Set"/>
 <artifact id="ValueSet/udp-identifier-type-vs" key="ValueSet-m11-identifier-type-vs" name="UDP Identifier Type Value Set"/>
 <artifact id="ValueSet/udp-narrative-elements-vs" key="ValueSet-narrative-elements-vs" name="UDP Narrative Elements Value Set using NCIT codes to create a FHIR value set."/>
 <artifact id="ValueSet/udp-party-role-type-vs" key="ValueSet-nci-study-role-vs" name="UDP Party Role Type Value Set"/>
+<artifact id="ValueSet/udp-condition-vs" key="ValueSet-udp-condition-vs" name="UDP Population Condition Value Set"/>
+<artifact id="ValueSet/udp-region-vs" key="ValueSet-udp-region-vs" name="UDP Region Value Set"/>
 <artifact id="ValueSet/udp-related-artifact-type-vs" key="ValueSet-udp-related-artifact-type-vs" name="UDP Related Artifact Type Value Set"/>
 <artifact id="ValueSet/udp-section-codes-vs" key="ValueSet-m11-section-codes-vs" name="UDP Section Codes Value Set"/>
 <artifact id="ValueSet/udp-study-title-type-vs" key="ValueSet-ddf-study-title-type-vs" name="UDP Study Title Type Value Set"/>
+<artifact id="ValueSet/udp-target-Maximum-vs" key="ValueSet-udp-target-Maximum-vs" name="UDP Target / Maximum"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page deprecated="true" key="05-protocol-preparation" name="05 Protocol Preparation"/>
@@ -95,6 +160,7 @@
 <page key="11-changes" name="Changes"/>
 <page key="crossreferences" name="Crossreferences"/>
 <page key="downloads" name="Downloads"/>
+<page key="examples" name="Examples"/>
 <page key="07-fhir-representation" name="Fhir Representation"/>
 <page key="index" name="Home"/>
 <page key="06-info-models" name="Info Models"/>

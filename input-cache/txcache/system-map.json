@@ -1,5 +1,23 @@
 {
   "systems" : [{
+    "system" : "http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-ballot3",
+    "url" : "http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-ballot3",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "http://hl7.org/fhir/ValueSet/basic-resource-type",
+    "url" : "http://hl7.org/fhir/ValueSet/basic-resource-type",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "http://hl7.org/fhir/fhir-types|6.0.0-ballot3",
+    "url" : "http://hl7.org/fhir/fhir-types|6.0.0-ballot3",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
     "system" : "http://loinc.org",
     "url" : "http://loinc.org",
     "authoritative" : [],
@@ -18,6 +36,12 @@
     "candidates" : []
   },
   {
+    "system" : "http://terminology.hl7.org/CodeSystem/mdr",
+    "url" : "http://terminology.hl7.org/CodeSystem/mdr",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
     "system" : "http://unitsofmeasure.org",
     "url" : "http://unitsofmeasure.org",
     "authoritative" : [],
@@ -26,6 +50,30 @@
   {
     "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
     "url" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "https://HL7Vulcan.org/UDP/Terminology",
+    "url" : "https://HL7Vulcan.org/UDP/Terminology",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "https://HL7Vulcan.org/UDP/Terminology/IDMP",
+    "url" : "https://HL7Vulcan.org/UDP/Terminology/IDMP",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "https://HL7Vulcan.org/UDP/target",
+    "url" : "https://HL7Vulcan.org/UDP/target",
+    "authoritative" : [],
+    "candidates" : []
+  },
+  {
+    "system" : "https://exemplarSponsor.com/sponsor-identifier",
+    "url" : "https://exemplarSponsor.com/sponsor-identifier",
     "authoritative" : [],
     "candidates" : []
   },
