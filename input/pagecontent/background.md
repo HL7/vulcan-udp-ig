@@ -41,7 +41,6 @@ This Implementation Guide was developed through collaboration contributions by m
 <div><img src="shipping-01.png" alt="shipping-01.png" style="max-width: 80%;
  height: auto;" />
 <p>Figure 1: Metaphor to visualize the relationship between artifacts across initiatives aiming to enable multiple formats of exchange of harmonized protocol content. </p></div>
-
 Governance Considerations: The Vulcan UDP project will collaborate with the parties mentioned within this IG to establish governance practices to retain alignment with ICH M11, USDM, and Controlled Terminology, establishing processes for coordination across organizations such as ICH, CDISC, NIH, Vulcan, and HL7. This approach impacts governance by ensuring long-term alignment and collaboration among various stakeholders.
 As a precursor to the long-term governance, one can consider how efforts have been aligned during the development of this and other artifacts. 
 
@@ -71,5 +70,4 @@ As a precursor to the long-term governance, one can consider how efforts have be
 | SoA    | Schedule of Activities                                       |
 | UDP    | Utilizing Digital Protocol (Vulcan FHIR Accelerator Project) |
 | USDM   | Unified Study Definition Model (CDISC Standard developed in partnership with TransCelerate under the Digital Data Flow initiative) |
-|        |                                                              |
 

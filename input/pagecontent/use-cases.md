@@ -1,10 +1,15 @@
+<div style="background-color: MediumOrchid; color: white; padding: 2px 5px;">
+  <strong>Not M11 Content</strong><br>
+  <span style="color: LightGray;"><strong>Content in this section is supplemental to ICH M11 specifications except where marked.</strong></span>
+</div>
+
 ### Use Cases & Work Flows 
 
 Selected use cases of value across clinical research and health IT settings can be enabled through FHIR-based exchange of narrative protocol text and structured protocol content. 
 
 The detail looks first at the use case addressed in development of this Implementation Guide, then looks towards additional use cases with which compatibility will be necessary and at future opportunities. 
 
-**Validation**: An Implementation Guide can specify required data elements, be prescriptive about the format of data items, specify the terminology coded items must be drawn from and check the data meets constrtaints specified in the implementation guide. This is done my importing the machine readable form of the implementation guide into the server and the transmitted data stating that it meets the restrictions of the implementation guide.
+**Validation**: An Implementation Guide can specify required data elements, be prescriptive about the format of data items, specify the terminology coded items must be drawn from and check the data meets constrtaints specified in the implementation guide. This is done by importing the machine readable form of the implementation guide into the server and the transmitted data stating that it meets the restrictions of the implementation guide.
 
 Thus the role of a FHIR server in automatically validating content according to the requirements of an implementation guide should be considered within the workflow. This allows both the sender and the receiver to validate content according to their chosen Implementation Guide. Validation by the sender and then again by the receiver gives both parties confidence in the quality of the data being transmitted.
 

@@ -1,3 +1,8 @@
+<div style="background-color: MediumOrchid; color: white; padding: 2px 5px;">
+  <strong>Not M11 Content</strong><br>
+  <span style="color: LightGray;"><strong>Content in this section is supplemental to ICH M11 specifications except where marked.</strong></span>
+</div>
+
 ### Terminology Preparation and Update
 
 The terminology used by M11 is defined in the M11 Technical Specification but is made available through the NCI Thesaurus.  In this IG the terminology presented in the value sets was constructed from an expansion from the NCI thesaurus.  If the IG is loaded into a FHIR server the terminology becomes available within that server and allows for validation.  
