@@ -35,3 +35,13 @@ Thumbs.db
 _build.new.bat
 input/pagecontent/*.png
 
+input/fsh 07-2026.zip
+_build.bat
+_build.new.bat
+_genonce.bat
+_genonce.sh
+_gencontinuous.bat
+_gencontinuous.sh
+_updatePublisher.bat
+_updatePublisher.sh
+_updatePublisher.zip

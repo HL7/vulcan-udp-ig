@@ -376,11 +376,11 @@ groups:
     - Practitioner/SponsorExpertPractitioner
     - Practitioner/SponsorPractitioner
 
-  GroupExemplar:
-    name: "Example Instances: Exemplar Protocol"
-    description: "These examples are a synthetic set of data that aims to exercise as many data points
-      as possible.  The protocol described is entierly made up for illustration."
-    resources:
+  #GroupExemplar:
+    #name: "Example Instances: Exemplar Protocol"
+    #description: "These examples are a synthetic set of data #that aims to exercise as many data points
+    #  as possible.  The protocol described is entierly made up #for illustration."
+    #resources:
    # - ResearchStudy/Exemplar-ResearchStudy-001
    # - Composition/Exemplar-Narrative
    # - Composition/Exemplar-Narrative-2.1
