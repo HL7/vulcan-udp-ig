@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ballotUrl="http://hl7.org/fhir/uv/clinical-study-protocol/2026May" ciUrl="https://github.com/HL7/vulcan-udp-ig" defaultVersion="1.0.0-ballot2" defaultWorkgroup="brr" gitUrl="https://github.com/HL7/vulcan-udp-ig" url="http://hl7.org/fhir/uv/clinical-study-protocol">
+<specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ballotUrl="http://hl7.org/fhir/uv/clinical-study-protocol/2026May" ciUrl="https://github.com/HL7/vulcan-udp-ig" defaultVersion="1.0.0-ballot2" defaultWorkgroup="brr" gitUrl="https://github.com/HL7/vulcan-udp-ig" url="http://hl7.org/fhir/uv/clinical-trial-protocol">
 <version code="current" url="https://github.com/HL7/vulcan-udp-ig"/>
 <version code="1.0.0-ballot2" url="http://hl7.org/fhir/uv/clinical-study-protocol/2026May"/>
 <version code="1.0.0-ballot" deprecated="true" url="http://hl7.org/fhir/uv/pharmaceutical-research-protocol/2025Sep"/>
@@ -12,7 +12,6 @@
 <artifact id="ResearchStudy/Section12-2" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="ResearchStudy/Section12-3a" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="ResearchStudy/Section12-3b" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
-<artifact id="ResearchStudy/Exemplar-ResearchStudy-Current-Amendment" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="Group/eligibility-group-inclusion-diagnosis-consent" key="Group-eligibility-group-inclusion-diagnosis-consent" name="Diagnosis and Consent Inclusion Criteria"/>
 <artifact id="Composition/Narrative-Complex" key="Composition-Narrative-Complex" name="Example Narrative Complex - Other Patterns and Non M11 Content Suggestion"/>
 <artifact id="Composition/Narrative-Composition-per-M11-Section-1" key="Composition-Narrative-Composition-per-M11-Section-1" name="Example Narrative Composition per M11 Section - Section 1"/>
@@ -39,29 +38,18 @@
 <artifact id="Composition/ReportingTable-Row2" key="Composition-ReportingTable-Row2" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
 <artifact id="Composition/ReportingTable-Row3" key="Composition-ReportingTable-Row3" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
 <artifact id="Organization/CoSponsorOrganization" key="Organization-Exemplar-CoSponsor-Organization" name="Exemplar CoSponsor Organization"/>
-<artifact id="Organization/Exemplar-CoSponsor-Organization" key="Organization-Exemplar-CoSponsor-Organization" name="Exemplar CoSponsor Organization"/>
 <artifact id="Practitioner/CoSponsorPractitioner" key="Practitioner-Exemplar-CoSponsor-Practitioner" name="Exemplar CoSponsor Practitioner"/>
-<artifact id="Practitioner/Exemplar-CoSponsor-Practitioner" key="Practitioner-Exemplar-CoSponsor-Practitioner" name="Exemplar CoSponsor Practitioner"/>
 <artifact id="MedicinalProductDefinition/ComparatorProduct-01" key="MedicinalProductDefinition-ComparatorProduct-01" name="Exemplar Comparator Product"/>
-<artifact id="MedicinalProductDefinition/Exemplar-ComparatorProduct" key="MedicinalProductDefinition-Exemplar-ComparatorProduct" name="Exemplar Comparator Product"/>
 <artifact id="Organization/DevicesOrganization" key="Organization-Exemplar-Devices-Organization" name="Exemplar Devices Organization"/>
-<artifact id="Organization/Exemplar-Devices-Organization" key="Organization-Exemplar-Devices-Organization" name="Exemplar Devices Organization"/>
 <artifact id="Organization/LocalSponsorOrganization" key="Organization-Exemplar-Local-Sponsor-Organization" name="Exemplar Local Sponsor Organization"/>
-<artifact id="Organization/Exemplar-Local-Sponsor-Organization" key="Organization-Exemplar-Local-Sponsor-Organization" name="Exemplar Local Sponsor Organization"/>
 <artifact id="Practitioner/LocalSponsorPractitioner" key="Practitioner-Exemplar-Local-Sponsor-Practitioner" name="Exemplar Local Sponsor Practitioner"/>
-<artifact id="Practitioner/Exemplar-Local-Sponsor-Practitioner" key="Practitioner-Exemplar-Local-Sponsor-Practitioner" name="Exemplar Local Sponsor Practitioner"/>
 <artifact id="MedicinalProductDefinition/InvestigationalMedicinalProduct" key="MedicinalProductDefinition-Exemplar-MedicinalProduct" name="Exemplar Medicinal Product"/>
-<artifact id="MedicinalProductDefinition/Exemplar-MedicinalProduct" key="MedicinalProductDefinition-Exemplar-MedicinalProduct" name="Exemplar Medicinal Product"/>
-<artifact id="Composition/Exemplar-Narrative" key="Composition-Exemplar-Narrative" name="Exemplar Protocol Narrative"/>
-<artifact id="Composition/Exemplar-Narrative-2.1" key="Composition-Exemplar-Narrative-2.1" name="Exemplar Protocol Narrative 2.1"/>
-<artifact id="Organization/Exemplar-Regulator-Organization" key="Organization-Exemplar-Regulator-Organization" name="Exemplar Regulating Authority (ERA)"/>
+<artifact deprecated="true" id="Composition/Exemplar-Narrative" key="Composition-Exemplar-Narrative" name="Exemplar Protocol Narrative"/>
+<artifact deprecated="true" id="Composition/Exemplar-Narrative-2.1" key="Composition-Exemplar-Narrative-2.1" name="Exemplar Protocol Narrative 2.1"/>
 <artifact id="Organization/Regulator-Organization" key="Organization-Exemplar-Regulator-Organization" name="Exemplar Regulating Authority (ERA)"/>
 <artifact id="Practitioner/SponsorExpertPractitioner" key="Practitioner-Exemplar-Sponsor-Expert-Practitioner" name="Exemplar Sponsor Expert Medical Practitioner"/>
-<artifact id="Practitioner/Exemplar-Sponsor-Expert-Practitioner" key="Practitioner-Exemplar-Sponsor-Expert-Practitioner" name="Exemplar Sponsor Expert Medical Practitioner"/>
 <artifact id="Organization/SponsorOrganization" key="Organization-Exemplar-Sponsor-Organization" name="Exemplar Sponsor Organization"/>
-<artifact id="Organization/Exemplar-Sponsor-Organization" key="Organization-Exemplar-Sponsor-Organization" name="Exemplar Sponsor Organization"/>
 <artifact id="Practitioner/SponsorPractitioner" key="Practitioner-Exemplar-Sponsor-Practitioner" name="Exemplar Sponsor Practitioner"/>
-<artifact id="Practitioner/Exemplar-Sponsor-Practitioner" key="Practitioner-Exemplar-Sponsor-Practitioner" name="Exemplar Sponsor Practitioner"/>
 <artifact id="CodeSystem/ncit-cs" key="CodeSystem-ncit-cs" name="Fragment of NCIT Code System"/>
 <artifact id="ValueSet/m11-population-type-vs" key="ValueSet-m11-population-type-vs" name="ICH M11 ..."/>
 <artifact id="ValueSet/m11-control-type-vs" key="ValueSet-m11-control-type-vs" name="ICH M11 ..."/>
@@ -135,7 +123,6 @@
 <artifact id="ResearchStudy/DesignTable-01" key="ResearchStudy-DesignTable-01" name="Protocol Design"/>
 <artifact id="StructureDefinition/m11-research-study-narratives" key="StructureDefinition-m11-research-study-narratives" name="Research Study Narratives"/>
 <artifact id="ResearchStudy/title-page-001" key="ResearchStudy-Exemplar-ResearchStudy-001" name="START HERE: Exemplar Research Study with narrative"/>
-<artifact id="ResearchStudy/Exemplar-ResearchStudy-001" key="ResearchStudy-Exemplar-ResearchStudy-001" name="START HERE: Exemplar Research Study with narrative"/>
 <artifact deprecated="true" id="StructureDefinition/study-design" key="StructureDefinition-study-design" name="StudyDesign"/>
 <artifact deprecated="true" id="Group/DIBASY-Eligibility" key="Group-DIBASY-Eligibility" name="StudyEligibilityCriteria: Eligibility Criteria for DIBASY Trial"/>
 <artifact id="ValueSet/udp-address-purpose-type-vs" key="ValueSet-udp-address-purpose-type-vs" name="UDP Address Purpose Type Value Set"/>
