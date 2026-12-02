@@ -8,10 +8,10 @@
 #name: PharmaceuticalResearchProtocol
 #title: Pharmaceutical Research Protocol (Vulcan UDP)
 id: hl7.fhir.uv.clinical-study-protocol
-canonical: http://hl7.org/fhir/uv/clinical-study-protocol
-name: ClincalStudyProtocol
+canonical: http://hl7.org/fhir/uv/clinical-trial-protocol
+name: ClincalTrialProtocol
 #title: "HL7 FHIR® Implementation Guide: Clinical Study Protocol, Edition 1"  
-title: Clinical Study Protocol
+title: Clinical Trial Protocol
 # description: Example Implementation Guide for getting started with SUSHI
 status:  active # draft | active | retired | unknown
 extension:
@@ -22,7 +22,7 @@ extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
     valueInteger: 2
 version: 1.0.0-ballot2  
-fhirVersion: 	6.0.0-ballot3 # https://www.hl7.org/fhir/valueset-FHIR-version.html
+fhirVersion: 	6.0.0-snapshot1 #6.0.0-ballot3 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 #fhirVersion: 4.0.1
 copyrightYear: 2026+
 releaseLabel: STU 1 Ballot2

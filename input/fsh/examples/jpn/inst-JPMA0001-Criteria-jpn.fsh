@@ -21,12 +21,12 @@ Description: "Example showing Janapese text"
 * characteristic[=].code = $SCT#64572001 "Disease (disorder)"
 * characteristic[=].valueCodeableConcept = $SCT#44054006 "Diabetes mellitus type 2 (disorder)"
 * characteristic[=].exclude = false
-* characteristic[=].timing.contextCode.coding.system = "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"
-* characteristic[=].timing.contextCode.coding.code = #C16735
-* characteristic[=].timing.contextCode.coding.display = "Informed Consent"
-* characteristic[=].timing.offsetDuration.comparator = #<
-* characteristic[=].timing.offsetDuration.value = 0
-* characteristic[=].timing.text = "before obtaining informed consent"
+* characteristic[=].relativeTime.contextCode.coding.system = "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"
+* characteristic[=].relativeTime.contextCode.coding.code = #C16735
+* characteristic[=].relativeTime.contextCode.coding.display = "Informed Consent"
+* characteristic[=].relativeTime.offsetDuration.comparator = #<
+* characteristic[=].relativeTime.offsetDuration.value = 0
+* characteristic[=].relativeTime.text = "before obtaining informed consent"
 
 // Inclusion 2
 // Male and female patients on diet and exercise therapy who are receiving treatment with one of the following oral hypoglycemic drugs
@@ -46,7 +46,7 @@ Description: "Example showing Janapese text"
 * characteristic[=].valueRange.low = 7.5 '%' "%"
 * characteristic[=].valueRange.high = 12 '%' "%"
 * characteristic[=].exclude = false
-* characteristic[=].timing.text = "at Visit 1"
+* characteristic[=].relativeTime.text = "at Visit 1"
 
 // Inclusion 5
 // Patients with hypertension on drug treatment, patients who have been using the antihypertensive drug stably for more than 4 weeks before the allocation of the study drug.
@@ -62,10 +62,10 @@ Description: "Example showing Janapese text"
 * characteristic[=].valueQuantity.comparator = #>=
 * characteristic[=].valueQuantity = 20 'a' "years"
 * characteristic[=].exclude = false
-* characteristic[=].timing.contextCode.coding.system = "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"
-* characteristic[=].timing.contextCode.coding.code = #C16735
-* characteristic[=].timing.contextCode.coding.display = "Informed Consent"
-* characteristic[=].timing.offsetDuration.value = 0
+* characteristic[=].relativeTime.contextCode.coding.system = "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"
+* characteristic[=].relativeTime.contextCode.coding.code = #C16735
+* characteristic[=].relativeTime.contextCode.coding.display = "Informed Consent"
+* characteristic[=].relativeTime.offsetDuration.value = 0
 
 // Inclusion 7
 // BMI (body mass index) less than or equal to 40.0 kg/m2 at Visit 1
@@ -74,7 +74,7 @@ Description: "Example showing Janapese text"
 * characteristic[=].valueQuantity.comparator = #<=
 * characteristic[=].valueQuantity = 40 'kg/m2' "kilogram per square meter (kg/m2)"
 * characteristic[=].exclude = false
-* characteristic[=].timing.text = "At Visit 1"
+* characteristic[=].relativeTime.text = "At Visit 1"
 
 // Inclusion 8
 // Patients who have obtained signed and dated written consent by Visit 1 in accordance with the GCP (Standards for the Conduct of Clinical Trials of Pharmaceuticals, March 27, 27, Ministry of Health and Welfare Ordinance) and the Pharmaceutical Affairs Act
