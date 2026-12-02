@@ -1,3 +1,8 @@
+<div style="background-color: MediumOrchid; color: white; padding: 2px 5px;">
+  <strong>Not M11 Content</strong><br>
+  <span style="color: LightGray;"><strong>Content in this section is supplemental to ICH M11 specifications except where marked.</strong></span>
+</div>
+
 The major FHIR elements used are discussed first followed by explanation of the mappings between M11, USDM and FHIR.
 
 ### FHIR Elements and Protocol Representation
@@ -90,10 +95,20 @@ The real power of a digital protocol comes from representing the content as a se
 
 <div><img src="structured-content-01.png" alt="structured-content-01.png" style="max-width: 80%;height: auto;"/>
 <p>Figure 6: Structured Content</p></div>
-
-
-
 Some of these extensions are general purpose and will be relevant beyond USDM and M11 and they can be profiled to tie them to exact requirements.
+
+#### M11 Approach
+<div style="background-color: MediumAquamarine; color: darkgreen; font-family: IBM Plex Mono, serif;; padding: 4px 8px; font-weight: bold;">
+  M11 Content
+</div>
+<div style="border-left: 4px solid MediumAquamarine; padding: 4px 0 4px 12px; margin-bottom: 8px;">
+<p>For M11, the approach chosen for most parts of the specification is to have multiple composition sections within a single narritive block.  The purpose of the sections is identified by using a value from the <a> [UDP Section Codes](ValueSet-udp-section-codes-vs.html) </a>.  This value set replicates the M11 Sections Codes with additional codes where a section does not have a entry in the M11 Section Codes. These additional codes are, as far as possible, drawn from the NCI Thesaurus following the hierarchy selected by the M11 Section Codes. 
+</p>
+<p>For the Title Page and Section 01 the majority of the data is structured and specific extensions have been developed to reflect this.  These are attached to the top level ResearchStudy rather than a Composition.
+</p>
+<p>In some cases, for example Section 06, there are a few data elements structured as a table in the M11 specification, the rest of Section 06 is dealt with as Composition.sections as described above.  To connect the structured data to the Composition.section there is a reference from Composition.section.extra to a block of structured data held in a custom extension.
+</p>
+</div>
 
 #### Hierarchy of Resources, Extensions and Profiles Used
 

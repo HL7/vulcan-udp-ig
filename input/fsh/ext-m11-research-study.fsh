@@ -27,7 +27,6 @@ Context: M11_ResearchStudyProfile
   * ^short = "Protocol version date"
   * ^definition = "The date on which the document is versioned."
   * ^comment = "The date on ResearchStudy is the date the resource last significantly changed - not the same as the protocol version date"
-<<<<<<< HEAD
 
 //-------------------------------------------------------------------------------------
 //
@@ -53,5 +52,3 @@ Context: M11_ResearchStudyProfile
 
 * extension[requirements].value[x] only string
 * extension[clarification].value[x] only string
-=======
->>>>>>> origin/main

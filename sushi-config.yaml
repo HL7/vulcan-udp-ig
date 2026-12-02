@@ -171,7 +171,7 @@ parameters:
 groups:
   GroupBASE:
     name: "Profiles & Extensions: Base"
-    description: Base Profiles and Extensions. M11 as part of the name only signifies alignment to M11 - HL7 is the owner
+    description: Base Profiles and Extensions. M11 as part of the name signifies alignment to M11
     resources:
     - StructureDefinition/m11-approval
     - StructureDefinition/m11-confidentiality-statement
