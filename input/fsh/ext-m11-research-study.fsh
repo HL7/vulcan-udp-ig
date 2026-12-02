@@ -1,6 +1,6 @@
 Extension: M11_ResearchStudy
 Id: m11-research-study
-Description: "Additions for M11 not otherwise dealt with"
+Description: "Additions required by M11 not otherwise dealt with"
 Title:  "M11 Research Study Extension"
 Context: M11_ResearchStudyProfile
 * insert rs-copyright-structure
@@ -27,6 +27,7 @@ Context: M11_ResearchStudyProfile
   * ^short = "Protocol version date"
   * ^definition = "The date on which the document is versioned."
   * ^comment = "The date on ResearchStudy is the date the resource last significantly changed - not the same as the protocol version date"
+<<<<<<< HEAD
 
 //-------------------------------------------------------------------------------------
 //
@@ -52,3 +53,5 @@ Context: M11_ResearchStudyProfile
 
 * extension[requirements].value[x] only string
 * extension[clarification].value[x] only string
+=======
+>>>>>>> origin/main
