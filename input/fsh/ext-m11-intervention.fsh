@@ -16,7 +16,7 @@ Description: """Profile of ActivityDefinition to be used as an Arm definition ac
 Extension: M11_Intervention
 Id: m11-intervention
 Description: """M11 Table of interventions"""
-//Context: M11_ResearchStudyProfile
+Context: ActivityDefinition
 * insert rs-copyright-structure
 * ^extension[$ext-fmm].valueInteger = 2
 * ^extension[$ext-wg].valueCode = #brr

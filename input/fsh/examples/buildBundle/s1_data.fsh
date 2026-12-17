@@ -89,7 +89,7 @@ This desceribes an entirely ficticious protocol for an imaginary product with Br
 * extension[design].extension[controlType].valueCodeableConcept = $NCIT#C49648 "Placebo"
 
 // C112038 condition - see binding Population Diagnosis or Condition
-* condition[+] = $SCT#9014002 "Psoriasis (SCT)" 
+* condition[+] = $SCT#56246009 "Plaque psoriasis" 
 
 // C97054 (Nonproprietary Name)  C142585 (INN) or not applicable M11 requires a narrative representation of the comparator - the name
 // TODO Must give guidance on identifying INN
@@ -104,7 +104,7 @@ This desceribes an entirely ficticious protocol for an imaginary product with Br
 * extension[design].extension[maximumAge].valueQuantity = 75 $NCIT#C29848 "Years" // 55 $NCIT#C29848 "Years"
 
 // XC217280 C218475 Intervention Assignment Method
-* extension[design].extension[interventionAssignmentMethod].valueCodeableConcept = $NCIT#C17649 "Other" //$NCIT#C25196 "Randomisation"
+* extension[design].extension[interventionAssignmentMethod].valueCodeableConcept = $NCIT#C25196 "Randomisation" //$NCIT#C25196 "Randomisation"
 
 // C223137 Randomisation Type
 * extension[design].extension[randomisationType].valueCodeableConcept.text = "Block randomisation with a block size of 6" //"block randomisation"

@@ -43,8 +43,8 @@ Description: """M11 AE Reporting Table"""
 * extension[eventType].value[x] only CodeableConcept
 * extension[otherEventType].value[x] only string  
 * extension[situationalScope].value[x] only string
-* extension[reportablePeriodStart].value[x] only date
-* extension[reportablePeriodEnd].value[x] only date
+* extension[reportablePeriodStart].value[x] only date or string
+* extension[reportablePeriodEnd].value[x] only date or string
 * extension[reportingTiming].value[x] only string
 * extension[reportingMethod].value[x] only string 
 * extension[backupReportingMethod].value[x] only string

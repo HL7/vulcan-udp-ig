@@ -359,7 +359,7 @@ groups:
     - Composition/Narrative-Composition-M11Section12
     - ResearchStudy/Section12-2
     - ResearchStudy/Section12-3a
-    - ResearchStudy/Section12-3b
+  #  - ResearchStudy/Section12-3b
 
   GroupMappingCommon:
     name: "Common external entities for M11 Mapping"

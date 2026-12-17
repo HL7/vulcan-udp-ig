@@ -50,11 +50,11 @@ Description: """
  
 * identifier[=].type.coding[+] = $NCIT#C218477 "Amendment Identifier"
 * identifier[=].system = $AmdID
-* identifier[=].value = "AMD-003" //"ABC-Exemplar(a)"
+* identifier[=].value = "EX2010/12(a)" //"ABC-Exemplar(a)"
 // for rendition if there is an amendment at this level need to go and find the amendment with this ID and display the scope
 
-* version = "4.0" //"(a)"
-* extension[m11-research-study].extension[versionDate].valueDate = 2026-01-20 //2017-10-01
+* version = "(a)" //"(a)"
+* extension[m11-research-study].extension[versionDate].valueDate = 2024-03-15 //2017-10-01
 * extension[m11-research-study].extension[originalProtocol].valueCodeableConcept = $NCIT#C49487 "No"  //$NCIT#C21848 "Protocol Previously Amended See Summary of Changes Before the Table of Contents"
 
 * title = "A Phase 3, Randomised, Double-Blind, Placebo-Controlled Study of Inhaled Exoticillin Compared to Intramuscular Exoticillin for Treatment of Bronchitis in Japanese Patients with Iatrogenic Diabetes Mellitus" //"A Phase 3 Study of Inhaled Exoticillin compared to Intramuscular Exoticillin for Treatment of Bronchtis Japanese Patients with Iatrogenic Diabetes Mellitus"
@@ -103,9 +103,9 @@ Description: """
 * associatedParty[=].role = $NCIT#C51876  "Sponsor Medical Expert"
 
 * extension[approval].extension[approvalDate].valueDate = 2024-03-15  //2017-10-05
-* extension[approval].extension[signatureUrl].valueUrl = "https://esign.exemplarpharma.com/EX2010-12-a" //"https://somelocation" 
+* extension[approval].extension[approvalLocation].valueUrl = "https://esign.exemplarpharma.com/EX2010-12-a" //"https://somelocation" 
 * extension[approval].extension[signature].valueSignature.data = "RHIgSmFuZSBTbWl0aCwgQ2hpZWYgTWVkaWNhbCBPZmZpY2Vy"
-* extension[approval].extension[signatureMethod].valueString = "Electronic signature held in the Exemplar document management system" //"electronic and wet ink copy"
+* extension[approval].extension[signatureLocation].valueString = "Electronic signature held in the Exemplar document management system" //"electronic and wet ink copy"
 
 //---------------------------------------------------------------
 // Amendment
@@ -134,10 +134,10 @@ xxx
 * identifier[=].type.coding[+].system = $NCIT
 * identifier[=].type.coding[=].code = #C218477
 * identifier[=].system = $AmdID
-* identifier[=].value = "AMD-003" //"ABC-Exemplar(a)"
+* identifier[=].value = "EX2010/12(a)" //"ABC-Exemplar(a)"
 
-* version = "4.0" //"(a)"
-* extension[m11-research-study].extension[versionDate].valueDate = 2026-01-20 //2017-10-01
+* version = "(a)" //"(a)"
+* extension[m11-research-study].extension[versionDate].valueDate = 2024-03-15 //2017-10-01
 * extension[m11-research-study].extension[originalProtocol].valueCodeableConcept = $NCIT#C49487 "No"  //$NCIT#C21848 "Protocol Previously Amended See Summary of Changes Before the Table of Contents"
 
 //----------------------------------
@@ -148,61 +148,52 @@ xxx
 
 * extension[m11-protocol-amendment][+].extension[identifier][+].valueIdentifier.type.coding[+] = $NCIT#C218477 "Amendment Identifier"
 * extension[m11-protocol-amendment][=].extension[identifier][=].valueIdentifier.system = $AmdID
-* extension[m11-protocol-amendment][=].extension[identifier][=].valueIdentifier.value = "AMD-003" //"ABC-Exemplar(a)"
+* extension[m11-protocol-amendment][=].extension[identifier][=].valueIdentifier.value = "EX2010/12(a)" //"ABC-Exemplar(a)"
 
-* extension[m11-protocol-amendment][=].extension[scope].valueCodeableConcept = $NCIT#C217026 "Not Global" //$NCIT#C217026	"Not Global"
+* extension[m11-protocol-amendment][=].extension[scope].valueCodeableConcept = $NCIT#C68846 "Global" //$NCIT#C217026	"Not Global"
 
-* extension[m11-protocol-amendment][=].extension[region].valueCodeableConcept = $iso3166-2#DE-BY "Bavaria" //$iso3166-2#AU-NSW "New South Wales"
 //* extension[m11-protocol-amendment][=].extension[site][+].valueIdentifier.system = $AmdSite
-* extension[m11-protocol-amendment][=].extension[site][+].valueIdentifier.value = "DE-007" //"exemplarSite-14"
 
 //..........
 
-* extension[m11-protocol-amendment][=].extension[previous].valueCodeableConcept =  $NCIT#C218487 "This protocol has been amended previously. Details of prior amendments are presented in Section 12.3 Prior Protocol Amendment(s)."  // $NCIT#C218488	"Protocol Previously Amended See Summary of Changes Before the Table of Contents"
+* extension[m11-protocol-amendment][=].extension[previous].valueCodeableConcept =  $NCIT#C218486 "This is the first protocol amendment."  // $NCIT#C218488	"Protocol Previously Amended See Summary of Changes Before the Table of Contents"
 
 // Approx. Enrolled at Time of Sponsor Approval:
-* extension[m11-protocol-amendment][=].extension[scopeImpact][+].extension[number].valuePositiveInt = 14 //234
-* extension[m11-protocol-amendment][=].extension[scopeImpact][=].extension[scope].valueCodeableConcept = $NCIT#C41065 "Locally" //$NCIT#C41065  "Locally"
+* extension[m11-protocol-amendment][=].extension[scopeImpact][+].extension[number].valueInteger = 45 //234
+* extension[m11-protocol-amendment][=].extension[scopeImpact][=].extension[scope].valueCodeableConcept = $NCIT#C68846 "Globally" //$NCIT#C41065  "Locally"
 
 // Primary Reason for Amendment:
-* extension[m11-protocol-amendment][=].extension[primaryReason].valueCodeableConcept = $NCIT#C17649 "Other" //$NCIT#C218490  "Regulatory Agency Request to Amend Amendment Reason"
-* extension[m11-protocol-amendment][=].extension[primaryReason].valueCodeableConcept.text = "Site-specific procedural clarification requested by local competent authority (BfArM) regarding biospecimen handling at sub-zero temperatures." //"Packaging revision"
+* extension[m11-protocol-amendment][=].extension[primaryReason].valueCodeableConcept = $NCIT#C218493 "New Safety Information Available" //$NCIT#C218490  "Regulatory Agency Request to Amend Amendment Reason"
 
 // Secondary Reason for Amendment:
 // TODO Make this ..*
 
-* extension[m11-protocol-amendment][=].extension[secondaryReason][+].valueCodeableConcept = $NCIT#C218501 "Inconsistency And/Or Error In The Protocol" //$NCIT#C218494  "Manufacturing Change Amendment Reason"
+* extension[m11-protocol-amendment][=].extension[secondaryReason][+].valueCodeableConcept = $NCIT#C218494 "Manufacturing Change" //$NCIT#C218494  "Manufacturing Change Amendment Reason"
 
 
 * extension[m11-protocol-amendment][=].extension[secondaryReason][+].valueCodeableConcept = $NCIT#C17649 "Other" //$NCIT#C218494  "Manufacturing Change Amendment Reason"
-* extension[m11-protocol-amendment][=].extension[secondaryReason][=].valueCodeableConcept.text = "Post-hoc editorial correction to German-language patient information sheet following mistranslation identified during internal QC review." //"Packaging revision"
+* extension[m11-protocol-amendment][=].extension[secondaryReason][=].valueCodeableConcept.text = "Packaging artwork update to comply with new regional labelling regulations." //"Packaging revision"
 
 // Amendment Summary:
-* extension[m11-protocol-amendment][=].extension[summary].valueString = "Site-specific amendment for investigational site DE-007 (Munich, Bavaria) to clarify biospecimen storage procedures and correct a mistranslation in the German-language patient information sheet. The biospecimen handling clarification was requested by the BfArM following a routine site inspection; the translation correction was identified during a scheduled internal quality control review. No changes are made to the core protocol design, endpoints, or statistical analysis plan." //"Manufacturing chanage to enable packaging change to recyclable materials."
+* extension[m11-protocol-amendment][=].extension[summary].valueString = "Amendment (a) introduces updated safety monitoring requirements following review of interim safety data, and clarifies the rescue medication protocol." //"Manufacturing chanage to enable packaging change to recyclable materials."
 
 // Substantial Impact on Safety or Rights?
 * extension[m11-protocol-amendment][=].extension[substantialImpactSafety].valueCodeableConcept = $NCIT#C49488 "Yes" // $NCIT#C49488  "Yes"
-* extension[m11-protocol-amendment][=].extension[substantialImpactSafetyComment].valueString = "The corrected patient information sheet removes ambiguous wording regarding optional sub-study participation; this directly affects the informed consent process and therefore constitutes a substantial impact on participants' rights." // "Specifically implemented to decrease safety risks."
+* extension[m11-protocol-amendment][=].extension[substantialImpactSafetyComment].valueString = "Updated safety monitoring frequency introduced to detect potential adverse effects earlier." // "Specifically implemented to decrease safety risks."
 
 // Substantial Impact on Reliability and Robustness?
-* extension[m11-protocol-amendment][=].extension[substantialImpactReliability].valueCodeableConcept = $NCIT#C49488 "Yes" //$NCIT#C49487  "No"
-* extension[m11-protocol-amendment][=].extension[substantialImpactReliabilityComment].valueString = "The biospecimen handling clarification specifies storage temperature tolerances (−80 °C ± 10 °C) that were previously undefined; failure to store samples correctly could compromise biomarker assay results, affecting data reliability for the secondary endpoints." // "Specifically implemented to decrease compliance risks."
+* extension[m11-protocol-amendment][=].extension[substantialImpactReliability].valueCodeableConcept = $NCIT#C49487 "No" //$NCIT#C49487  "No"
 
 // Table Overview of Changes in the Current Amendment
 
-* extension[m11-protocol-amendment][=].extension[details][+].extension[detail].valueString = "Revised Section 8.4 (Biospecimen Handling) to specify storage temperature as −80 °C ± 10 °C and maximum freeze-thaw cycles as 2, applicable to site DE-007 only." //"Clarification"
-* extension[m11-protocol-amendment][=].extension[details][=].extension[rationale].valueString = "BfArM inspection finding (Ref: BfArM-2025-DE007-INS-04): site-specific clarification required for biospecimen storage conditions." //"Clarification of synopsis at request of regulator"
+* extension[m11-protocol-amendment][=].extension[details][+].extension[detail].valueString = "Updated safety monitoring schedule — DSMB review frequency increased from 6-monthly to 3-monthly." //"Clarification"
+* extension[m11-protocol-amendment][=].extension[details][=].extension[rationale].valueString = "Interim safety data indicated a need for more frequent safety oversight." //"Clarification of synopsis at request of regulator"
 * extension[m11-protocol-amendment][=].extension[details][=].extension[section].valueCodeableConcept = $NCIT#C217349 "Section 8" //$NCIT#C218515  "ICH M11 Protocol Section 1.1 Protocol Synopsis"
 
 
-* extension[m11-protocol-amendment][=].extension[details][+].extension[detail].valueString = "Corrected mistranslation in German-language Patient Information Sheet v1.2: 'Teilnahme ist obligatorisch' amended to 'Teilnahme ist freiwillig' (participation is voluntary, not mandatory) in the sub-study consent section." //"Clarification"
-* extension[m11-protocol-amendment][=].extension[details][=].extension[rationale].valueString = "Internal QC review (QC-2025-112) identified mistranslation that incorrectly described optional sub-study participation as mandatory." //"Clarification of synopsis at request of regulator"
-* extension[m11-protocol-amendment][=].extension[details][=].extension[section].valueCodeableConcept = $NCIT#C217356 "Section Title Page" //$NCIT#C218515  "ICH M11 Protocol Section 1.1 Protocol Synopsis"
-
-
-* extension[m11-protocol-amendment][=].extension[details][+].extension[detail].valueString = "Updated site DE-007 contact details: Principal Investigator changed from Dr. H. Brandt to Dr. A. Müller effective 1 February 2026 following PI transfer." //"Clarification"
-* extension[m11-protocol-amendment][=].extension[details][=].extension[rationale].valueString = "Site-initiated PI transfer approved by Ethics Committee (EC Ref: LMU-2025-487) and notified to BfArM." //"Clarification of synopsis at request of regulator"
-* extension[m11-protocol-amendment][=].extension[details][=].extension[section].valueCodeableConcept = $NCIT#C217356 "Section Title Page" //$NCIT#C218515  "ICH M11 Protocol Section 1.1 Protocol Synopsis"
+* extension[m11-protocol-amendment][=].extension[details][+].extension[detail].valueString = "Rescue medication protocol clarified to include oral corticosteroids as second-line option." //"Clarification"
+* extension[m11-protocol-amendment][=].extension[details][=].extension[rationale].valueString = "Feedback from investigator sites indicated ambiguity in the original wording." //"Clarification of synopsis at request of regulator"
+* extension[m11-protocol-amendment][=].extension[details][=].extension[section].valueCodeableConcept = $NCIT#C217347 "Section 6" //$NCIT#C218515  "ICH M11 Protocol Section 1.1 Protocol Synopsis"
 
 
 //* extension[m11-protocol-amendment][=].extension[scopeImpact][+].extension[scope].valueCodeableConcept = $NCIT#C68846  "Global"
@@ -219,3 +210,132 @@ xxx
 //     """
 
 
+Instance: InvestigationalMedicinalProduct
+InstanceOf: MedicinalProductDefinition
+Title: "Exemplar Medicinal Product"
+Usage: #example
+Description: """Illustration of a MedicinalProductDefinition used by the protocol
+"""
+
+* identifier[+].type.coding[+] = $NCIT#C218675 "Sponsor's Investigational Product Code"
+* identifier[=].system = $SpID
+* identifier[=].value = "EX2010/12-IH; EX2010/12-IM" //"EX2015/03"
+
+* name[+].productName = "Exoticillin dry powder for inhalation; Exoticillin solution for injection" //"exoticillin 100micrograms/dose dry powder inhaler"
+* name[=].type = $NCIT#C97054 "Nonproprietary Name(s)"
+* name[+].productName = "Exoticillin Inhaler; Exoticillin Injector" //"Exotex 100 Inhaler"
+* name[=].type = $NCIT#C71898 "Proprietary Name(s)"
+
+//---------------------------------------------------------------
+// Organisations
+
+Instance: SponsorOrganization
+InstanceOf: Organization
+Title: "Exemplar Sponsor Organization"
+Usage: #example
+Description: "A minimal Organization definition"
+
+* name = "Exemplar Pharmaceuticals Ltd" //"Exemplar Pharmaceuticals Co."
+* contact[+].purpose.coding[+] = http://terminology.hl7.org/CodeSystem/contactentity-type#ADMIN "Administrative" //"Contact details for administrative enquiries."
+* contact[=].address.line[+] = "1 Science Park, Cambridge, CB4 0WA, United Kingdom" //"Exemplar Road"
+
+//=======================================
+//
+
+Instance: CoSponsorOrganization
+InstanceOf: Organization
+Title: "Exemplar CoSponsor Organization"
+Usage: #example
+Description: "A minimal Organization definition"
+
+//* name = "Exemplaire Produits Pharmaceutiques Co."
+* name = "Exemplar Pharmazeutika GmBH." //"Exemplar Pharmazeutika GmBH."
+* contact[+].purpose.coding[+] = http://terminology.hl7.org/CodeSystem/contactentity-type#ADMIN "Administrative" //"Contact details for administrative enquiries."
+* contact[=].address.line[+] = "Exemplar Strasse" //"Exemplar Strasse"
+
+//=======================================
+//
+
+Instance: LocalSponsorOrganization
+InstanceOf: Organization
+Title: "Exemplar Local Sponsor Organization"
+Usage: #example
+Description: "A minimal Organization definition"
+
+* name = "Exemplar Pharmaceuticals Japan K.K." //"Fictive Pharmaceuticals (Australia) Pty"
+* contact[+].purpose.coding[+] = http://terminology.hl7.org/CodeSystem/contactentity-type#ADMIN "Administrative" //"Contact details for administrative enquiries."
+* contact[=].address.line[+] = "2-1-1 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan"  //"Fictive High Road"
+
+
+//=======================================
+//
+
+Instance: DevicesOrganization
+InstanceOf: Organization
+Title: "Exemplar Devices Organization"
+Usage: #example
+Description: "A minimal Organization definition"
+
+* name = "Exemplar Devices Ltd" //"Exemplar Devices Ltd"
+* contact[+].purpose.coding[+] = http://terminology.hl7.org/CodeSystem/contactentity-type#ADMIN "Administrative" //"Contact details for administrative enquiries."
+* contact[=].address.line[+] = "Exemplar Road" //"Exemplar Road"
+
+
+//=======================================
+//
+
+//---------------------------------------------------------------
+// Practitioners
+
+Instance: SponsorPractitioner
+InstanceOf: Practitioner
+Title: "Exemplar Sponsor Practitioner"
+Usage: #example
+Description: "A minimal Practitioner definition"
+
+* name.text = "Exemplar Pharmaceuticals Ltd" //"Dr Exemplar Practitioner"
+// assume Sponsor as an individual has the same legal address
+* address[+].line[+] = "1 Science Park, Cambridge, CB4 0WA, United Kingdom" //"Exemplar Road"
+
+
+//=======================================
+//
+
+Instance: CoSponsorPractitioner
+InstanceOf: Practitioner
+Title: "Exemplar CoSponsor Practitioner"
+Usage: #example
+Description: "A minimal Practitioner definition"
+
+* name.text = "Exemplar Pharmazeutika GmBH." //"Dr Exemplar von Practitioner"
+// assume Sponsor as an individual has the same legal address
+* address[+].line[+] = "Exemplar Strasse" //"Exemplar Strasse"
+
+
+//=======================================
+//
+
+Instance: LocalSponsorPractitioner
+InstanceOf: Practitioner
+Title: "Exemplar Local Sponsor Practitioner"
+Usage: #example
+Description: "A minimal Practitioner definition"
+
+* name.text = "Exemplar Pharmaceuticals Japan K.K." //"Bruce Exemplar"
+// assume Sponsor as an individual has the same legal address
+* address[+].line[+] = "2-1-1 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan" //"Fictive High Road"
+
+//=======================================
+//
+
+Instance: SponsorExpertPractitioner
+InstanceOf: Practitioner
+Title: "Exemplar Sponsor Expert Medical Practitioner"
+Usage: #example
+Description: "A minimal Practitioner definition"
+
+* text.status = #generated
+* text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\" lang = \"en\" xml:lang = \"en\">
+  Medical Expert contact details held in the sponsor TMF
+    </div>"
+* name.text = "Dr James Brown, MD PhD, Exemplar Pharmaceuticals Ltd, james.brown@exemplarpharma.com" //"Dr Exemplar Consultant"
