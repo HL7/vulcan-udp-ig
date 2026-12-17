@@ -12,7 +12,7 @@ Context: M11_ProtocolAmendment
   number 1..1 and  // Integer or Percent
   scope 1..1  // code for one of country, region or site
 
-* extension[number].value[x] only positiveInt or Quantity // Need to constrain to %
+* extension[number].value[x] only integer or Quantity // Need to constrain to %
   * ^short = "Number of participants, or % of participants"
 
 * extension[scope].value[x] only CodeableConcept // Changed from code in EBM

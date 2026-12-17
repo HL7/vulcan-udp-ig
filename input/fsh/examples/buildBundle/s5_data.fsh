@@ -63,6 +63,7 @@ Participants must meet all of the following inclusion criteria to be eligible fo
 Participants meeting any of the following exclusion criteria are not eligible for enrolment.
     </div>
     """
+//  * extension[order].valueInteger = {{n}}
 
 * section[+]
   * title = "Section 5.4.1"
@@ -102,7 +103,7 @@ Participants must avoid grapefruit, grapefruit juice, and Seville oranges from 7
 
 * section[+]
   * title = "Section 5.5.2"
-  * code = $NCIT#C218559  "ICH M11 Protocol Section 5.5.2 Caffeine, Alcohol, Tobacco, and Other Restrictions"
+  * code = $NCIT#C218556  "ICH M11 Protocol Section 5.5.2 Caffeine, Alcohol, Tobacco, and Other Restrictions"
   * text.status = #additional
   * text.div = """<div xmlns='http://www.w3.org/1999/xhtml' xml:lang="en" lang="en"> 
 Participants must abstain from alcohol consumption within 24 hours prior to and 24 hours following each study visit.

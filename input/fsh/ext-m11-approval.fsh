@@ -12,20 +12,21 @@ Context: M11_ResearchStudyProfile
 * . ^definition = "Signature and date for approval."
 * . ^comment = "This may need transferring into the StudyDesign profile eventually."
 
-* obeys date-required
+//* obeys date-required
 
 * extension contains
   approvalDate 0..1 MS and
+  approvalLocation 0..1 MS and
   signature 0..1 and //Signature
-  signatureUrl 0..1 MS and
-  signatureMethod 0..1
+  signatureLocation 0..1 MS
 
 * extension[approvalDate].value[x] only date
+* extension[approvalLocation].value[x] only string or url
 * extension[signature].value[x] only Signature
-* extension[signatureUrl].value[x] only string or url
-* extension[signatureMethod].value[x] only string
+* extension[signatureLocation].value[x] only string or url
 
-Invariant: date-required
-Description: "At least one of approvalDate or signatureUrl SHOULD be populated."
-Expression: "extension.where(url = 'approvalDate').exists() or extension.where(url = 'signatureUrl').exists()"
-Severity: #warning
+
+// Invariant: date-required
+// Description: "At least one of approvalDate or signatureUrl SHOULD be populated."
+// Expression: "extension.where(url = 'approvalDate').exists() or extension.where(url = 'signatureUrl').exists()"
+// Severity: #warning

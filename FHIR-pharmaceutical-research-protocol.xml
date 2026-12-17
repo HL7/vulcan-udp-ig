@@ -11,7 +11,6 @@
 <artifact id="ResearchStudy/Amendment-001" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="ResearchStudy/Section12-2" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="ResearchStudy/Section12-3a" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
-<artifact id="ResearchStudy/Section12-3b" key="ResearchStudy-Exemplar-ResearchStudy-Current-Amendment" name="Current amendments details"/>
 <artifact id="Group/eligibility-group-inclusion-diagnosis-consent" key="Group-eligibility-group-inclusion-diagnosis-consent" name="Diagnosis and Consent Inclusion Criteria"/>
 <artifact id="Composition/Narrative-Complex" key="Composition-Narrative-Complex" name="Example Narrative Complex - Other Patterns and Non M11 Content Suggestion"/>
 <artifact id="Composition/Narrative-Composition-per-M11-Section-1" key="Composition-Narrative-Composition-per-M11-Section-1" name="Example Narrative Composition per M11 Section - Section 1"/>
@@ -37,6 +36,7 @@
 <artifact id="Composition/ReportingTable-Row1" key="Composition-ReportingTable-Row1" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
 <artifact id="Composition/ReportingTable-Row2" key="Composition-ReportingTable-Row2" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
 <artifact id="Composition/ReportingTable-Row3" key="Composition-ReportingTable-Row3" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
+<artifact id="Composition/Estimands-secondary-02" key="Composition-Estimands-secondary-02" name="Example Narrative with Section per Section - (this is the Composition Title}"/>
 <artifact id="Organization/CoSponsorOrganization" key="Organization-Exemplar-CoSponsor-Organization" name="Exemplar CoSponsor Organization"/>
 <artifact id="Practitioner/CoSponsorPractitioner" key="Practitioner-Exemplar-CoSponsor-Practitioner" name="Exemplar CoSponsor Practitioner"/>
 <artifact id="MedicinalProductDefinition/ComparatorProduct-01" key="MedicinalProductDefinition-ComparatorProduct-01" name="Exemplar Comparator Product"/>
@@ -131,6 +131,7 @@
 <artifact id="ValueSet/udp-narrative-elements-vs" key="ValueSet-narrative-elements-vs" name="UDP Narrative Elements Value Set using NCIT codes to create a FHIR value set."/>
 <artifact id="ValueSet/udp-party-role-type-vs" key="ValueSet-nci-study-role-vs" name="UDP Party Role Type Value Set"/>
 <artifact id="ValueSet/udp-condition-vs" key="ValueSet-udp-condition-vs" name="UDP Population Condition Value Set"/>
+<artifact id="ValueSet/udp-product-name-type-vs" key="ValueSet-udp-product-name-type-vs" name="UDP Product Name Type Value Set"/>
 <artifact id="ValueSet/udp-region-vs" key="ValueSet-udp-region-vs" name="UDP Region Value Set"/>
 <artifact id="ValueSet/udp-related-artifact-type-vs" key="ValueSet-udp-related-artifact-type-vs" name="UDP Related Artifact Type Value Set"/>
 <artifact id="ValueSet/udp-section-codes-vs" key="ValueSet-m11-section-codes-vs" name="UDP Section Codes Value Set"/>

@@ -42,9 +42,9 @@ minimumAge 1..1 MS and
 unitsOfMinimumAge 1..1 MS and
 maximumAge 1..1 MS and
 unitsOfMaximumAge 1..1 MS and
-interventionAssignmentMethod 1..1 MS and
+interventionAssignmentMethod 0..1 MS and
 randomisationType 1..1 MS and // invarint MS if type is randomisation and //(0..1)
-otherInterventionAssignmentMethod 1..1 MS and // invariant  //(0..1)
+otherInterventionAssignmentMethod 0..1 MS and // invariant  //(0..1)
 stratificationIndicator 1..1 MS and
 siteDistribution 1..1 MS and
 siteGeographicScope 1..1 MS and
